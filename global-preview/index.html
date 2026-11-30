@@ -80,10 +80,8 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 .public-nav .nav-more-menu{position:absolute;top:calc(100% + 14px);left:0;min-width:185px;padding:9px;border:1px solid rgba(212,160,23,.28);border-radius:14px;background:#101f38;box-shadow:0 12px 28px rgba(0,0,0,.3);z-index:80}
 .public-nav .nav-more-menu a{display:block;padding:9px 11px;color:#d7deea;text-decoration:none;font-size:13px;border-radius:7px;white-space:nowrap}
 .public-nav .nav-more-menu a:hover{background:rgba(212,160,23,.14);color:var(--gold2)}
-.public-nav .nav-enroll{min-height:0;padding:0;border:0;border-radius:0;background:transparent;color:#d7deea!important;font-size:14px;font-weight:500}
-.public-nav .nav-enroll:hover{background:transparent;border:0;color:var(--gold2)!important}
-.public-nav .nav-login>summary{min-height:0;padding:10px 22px;border:0;border-radius:50px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--navy);font-size:13px;font-weight:700;transition:background .2s,transform .2s;}
-.public-nav .nav-login>summary:hover{background:linear-gradient(135deg,var(--gold2),#f6d36b);color:var(--navy);transform:translateY(-1px)}
+.public-nav .nav-enroll,.public-nav .nav-login>summary{display:inline-flex;align-items:center;justify-content:center;min-height:0;padding:10px 22px;border:0;border-radius:50px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--navy)!important;font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap;transition:background .2s,transform .2s;}
+.public-nav .nav-enroll:hover,.public-nav .nav-login>summary:hover{background:linear-gradient(135deg,var(--gold2),#f6d36b);color:var(--navy)!important;transform:translateY(-1px)}
 .public-nav .nav-login-menu{top:calc(100% + 14px)}
 @media(max-width:1050px){.public-nav{gap:10px}.public-nav>a:not(.nav-enroll),.public-nav .nav-more>summary{font-size:12px}.public-nav .nav-enroll,.public-nav .nav-login>summary{font-size:12px;padding:9px 14px}}
 @media(max-width:760px){.nav{align-items:flex-start;flex-direction:column;gap:12px;padding:14px 0}.public-nav{width:100%;justify-content:flex-start;flex-wrap:wrap;gap:12px 16px}.public-nav .nav-more-menu{top:calc(100% + 8px)}.country-control{margin-bottom:8px}}
