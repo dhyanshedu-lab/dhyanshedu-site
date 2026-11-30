@@ -68,16 +68,34 @@ form{display:grid;gap:13px}.form-row{display:grid;grid-template-columns:1fr 1fr;
 footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px}footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}footer a{color:var(--gold2);text-decoration:none}
 @media(max-width:850px){.hero-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:60px 0}.hero-panel{max-width:620px}.nav{align-items:flex-start;flex-wrap:wrap;padding:12px 0}.navlinks{width:100%;justify-content:flex-start;gap:7px}.navlinks>a{min-height:36px;padding:7px 11px;font-size:11px}.nav-enroll,.nav-login>summary{min-height:36px;padding:7px 12px;font-size:11px}.cards,.fee-grid{grid-template-columns:repeat(2,1fr)}.testimonials-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:580px){.wrap{width:min(100% - 30px,1120px)}.nav{min-height:68px;flex-wrap:wrap;padding:9px 0}.brand{font-size:19px}.brand img{width:36px;height:36px}.navlinks{width:100%;margin-left:0;justify-content:flex-start;gap:6px}.navlinks>a{min-height:34px;padding:6px 9px;font-size:10px}.country-control{width:100%;justify-content:flex-end;padding-bottom:5px}.cards,.fee-grid,.curriculum-grid,.steps,.trust-grid,.form-row{grid-template-columns:1fr}.trust-grid{gap:10px}.section-head{margin-bottom:27px}section{padding:58px 0}.hero-panel,.panel{padding:20px}.fee-card h3{min-height:0}.mentor-highlights,.testimonials-grid{grid-template-columns:1fr}.mentor .section-container,.testimonials .section-container{width:min(100% - 30px,1120px)}.nav-login-menu{right:auto;left:0}}
+
+/* Match the primary public website navigation pattern */
+.public-nav{gap:clamp(12px,1.25vw,20px);flex-wrap:nowrap}
+.public-nav>a:not(.nav-enroll){min-height:0;padding:0;border:0;border-radius:0;background:transparent;color:#d7deea;font-size:14px;font-weight:500;transition:color .2s}
+.public-nav>a:not(.nav-enroll):hover{background:transparent;border:0;color:var(--gold2)}
+.public-nav .nav-more,.public-nav .nav-login{position:relative}
+.public-nav .nav-more>summary,.public-nav .nav-login>summary{display:inline-flex;align-items:center;gap:7px;list-style:none;cursor:pointer;color:#d7deea;font:500 14px Poppins,Arial,sans-serif;white-space:nowrap}
+.public-nav .nav-more>summary::-webkit-details-marker,.public-nav .nav-login>summary::-webkit-details-marker{display:none}
+.public-nav .nav-more>summary i,.public-nav .nav-login>summary i{font-size:10px}
+.public-nav .nav-more-menu{position:absolute;top:calc(100% + 14px);left:0;min-width:185px;padding:9px;border:1px solid rgba(212,160,23,.28);border-radius:14px;background:#101f38;box-shadow:0 12px 28px rgba(0,0,0,.3);z-index:80}
+.public-nav .nav-more-menu a{display:block;padding:9px 11px;color:#d7deea;text-decoration:none;font-size:13px;border-radius:7px;white-space:nowrap}
+.public-nav .nav-more-menu a:hover{background:rgba(212,160,23,.14);color:var(--gold2)}
+.public-nav .nav-enroll{min-height:0;padding:10px 22px;border:0;border-radius:50px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--navy)!important;font-size:13px;font-weight:700}
+.public-nav .nav-enroll:hover{background:linear-gradient(135deg,var(--gold2),#f6d36b);border:0;color:var(--navy)}
+.public-nav .nav-login>summary{min-height:0;padding:0;border:0;background:transparent;color:#d7deea;font-size:14px;font-weight:500}
+.public-nav .nav-login-menu{top:calc(100% + 14px)}
+@media(max-width:1050px){.public-nav{gap:10px}.public-nav>a:not(.nav-enroll),.public-nav .nav-more>summary,.public-nav .nav-login>summary{font-size:12px}.public-nav .nav-enroll{padding:9px 14px}}
+@media(max-width:760px){.nav{align-items:flex-start;flex-direction:column;gap:12px;padding:14px 0}.public-nav{width:100%;justify-content:flex-start;flex-wrap:wrap;gap:12px 16px}.public-nav .nav-more-menu{top:calc(100% + 8px)}.country-control{margin-bottom:8px}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="/"><img src="/logo.png" alt="DhyanshEdu"><span>Dhyansh<span>Edu</span></span></a>
-<nav class="navlinks" aria-label="Main navigation"><a href="#programmes">Programmes</a><a href="#curricula">Curricula</a><a href="#fees">Fees</a><a href="#approach">Our approach</a><a href="https://mathwrite.dhyanshedu.com">AI Math Solver</a><a href="#mentor">Mentor</a><a href="#testimonials">Reviews</a><a class="nav-enroll" href="#assessment">Enroll Now</a><details class="nav-login"><summary>Login <i class="fa-solid fa-chevron-down"></i></summary><div class="nav-login-menu"><a href="https://portal.dhyanshedu.com/?role=admin" target="_blank" rel="noopener noreferrer">Admin Login</a><a href="https://portal.dhyanshedu.com/?role=teacher" target="_blank" rel="noopener noreferrer">Teacher Login</a><a href="https://portal.dhyanshedu.com/?role=student" target="_blank" rel="noopener noreferrer">Student Login</a></div></details></nav>
+<nav class="navlinks public-nav" aria-label="Main navigation"><a href="#home">Home</a><a href="#programmes">Courses</a><a href="https://mathwrite.dhyanshedu.com">AI Math Solver</a><details class="nav-more"><summary>More <i class="fa-solid fa-chevron-down"></i></summary><div class="nav-more-menu"><a href="#curricula">Curricula</a><a href="#fees">Fees</a><a href="#approach">Our approach</a><a href="#mentor">Mentor</a><a href="#testimonials">Reviews</a><a href="#assessment">Contact</a></div></details><a class="nav-enroll" href="#assessment">Enroll Now</a><details class="nav-login"><summary>Login <i class="fa-solid fa-chevron-down"></i></summary><div class="nav-login-menu"><a href="https://portal.dhyanshedu.com/?role=admin" target="_blank" rel="noopener noreferrer">Admin Login</a><a href="https://portal.dhyanshedu.com/?role=teacher" target="_blank" rel="noopener noreferrer">Teacher Login</a><a href="https://portal.dhyanshedu.com/?role=student" target="_blank" rel="noopener noreferrer">Student Login</a></div></details></nav>
 <div class="country-control"><label for="countrySelect">Your location</label><select id="countrySelect"><option value="IN">India · INR</option><option value="AE">UAE · AED</option><option value="GB">United Kingdom · GBP</option><option value="AU">Australia · AUD</option><option value="US">United States · USD</option><option value="OTHER">Other / Global</option></select></div>
 </div></header>
 <main>
-<section class="hero"><div class="wrap hero-grid"><div>
+<section class="hero" id="home"><div class="wrap hero-grid"><div>
 <span class="eyebrow">A dedicated Maths learning academy</span>
 <h1>Build confidence. <span class="gold">Think clearly.</span> Master Mathematics.</h1>
 <p class="hero-copy">Live, teacher-led online Maths classes for students in Classes 4–12, shaped around each student's school curriculum, learning needs and goals. Choose personal one-to-one support or learn in a small group of just 3–4 students.</p>
