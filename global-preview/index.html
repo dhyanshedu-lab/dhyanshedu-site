@@ -80,11 +80,12 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 .public-nav .nav-more-menu{position:absolute;top:calc(100% + 14px);left:0;min-width:185px;padding:9px;border:1px solid rgba(212,160,23,.28);border-radius:14px;background:#101f38;box-shadow:0 12px 28px rgba(0,0,0,.3);z-index:80}
 .public-nav .nav-more-menu a{display:block;padding:9px 11px;color:#d7deea;text-decoration:none;font-size:13px;border-radius:7px;white-space:nowrap}
 .public-nav .nav-more-menu a:hover{background:rgba(212,160,23,.14);color:var(--gold2)}
-.public-nav .nav-enroll{min-height:0;padding:10px 22px;border:0;border-radius:50px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--navy)!important;font-size:13px;font-weight:700}
-.public-nav .nav-enroll:hover{background:linear-gradient(135deg,var(--gold2),#f6d36b);border:0;color:var(--navy)}
-.public-nav .nav-login>summary{min-height:0;padding:0;border:0;background:transparent;color:#d7deea;font-size:14px;font-weight:500}
+.public-nav .nav-enroll{min-height:0;padding:0;border:0;border-radius:0;background:transparent;color:#d7deea!important;font-size:14px;font-weight:500}
+.public-nav .nav-enroll:hover{background:transparent;border:0;color:var(--gold2)!important}
+.public-nav .nav-login>summary{min-height:0;padding:0;border:0;background:transparent;color:#d7deea;font-size:14px;font-weight:500;transition:color .2s}
+.public-nav .nav-login>summary:hover{color:var(--gold2)}
 .public-nav .nav-login-menu{top:calc(100% + 14px)}
-@media(max-width:1050px){.public-nav{gap:10px}.public-nav>a:not(.nav-enroll),.public-nav .nav-more>summary,.public-nav .nav-login>summary{font-size:12px}.public-nav .nav-enroll{padding:9px 14px}}
+@media(max-width:1050px){.public-nav{gap:10px}.public-nav>a:not(.nav-enroll),.public-nav .nav-more>summary,.public-nav .nav-login>summary,.public-nav .nav-enroll{font-size:12px}}
 @media(max-width:760px){.nav{align-items:flex-start;flex-direction:column;gap:12px;padding:14px 0}.public-nav{width:100%;justify-content:flex-start;flex-wrap:wrap;gap:12px 16px}.public-nav .nav-more-menu{top:calc(100% + 8px)}.country-control{margin-bottom:8px}}
 </style>
 </head>
@@ -256,6 +257,33 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 </main>
 <footer><div class="wrap"><span>© 2026 DhyanshEdu. All rights reserved.</span><span><a href="https://mathwrite.dhyanshedu.com">AI Math Solver</a> · <a href="https://portal.dhyanshedu.com">Student & Teacher Portal</a></span></div></footer>
 <script>
+
+// Close navigation dropdowns when the user moves away from them.
+const navDropdowns=[...document.querySelectorAll('.public-nav details')];
+function closeNavDropdowns(except=null){navDropdowns.forEach(item=>{if(item!==except)item.open=false;});}
+navDropdowns.forEach(item=>{
+  item.addEventListener('toggle',()=>{if(item.open)closeNavDropdowns(item);});
+  item.querySelector('summary').addEventListener('click',event=>{
+    event.preventDefault();
+    const shouldOpen=!item.open;
+    closeNavDropdowns();
+    item.open=shouldOpen;
+  });
+});
+document.addEventListener('click',event=>{
+  if(!event.target.closest('.public-nav details'))closeNavDropdowns();
+});
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape')closeNavDropdowns();
+});
+let navScrollClose;
+window.addEventListener('scroll',()=>{
+  closeNavDropdowns();
+},{passive:true});
+document.querySelectorAll('.public-nav a').forEach(link=>{
+  link.addEventListener('click',()=>closeNavDropdowns());
+});
+
 const API='https://dhyanshedu-api-proxy.dhyanshedu.workers.dev';
 const countryNames={IN:'India',AE:'United Arab Emirates',GB:'United Kingdom',AU:'Australia',US:'United States',OTHER:'Other / Global'};
 const currencyNames={IN:'INR',AE:'AED',GB:'GBP',AU:'AUD',US:'USD',OTHER:'Local currency'};
