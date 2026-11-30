@@ -2031,6 +2031,10 @@
                                 enquire.href = '#contact';
                                 enquire.dataset.feePlan = plan.id;
                                 enquire.textContent = 'Enquire';
+                                enquire.addEventListener('click', () => {
+                                    select.value = plan.id;
+                                    updateCustomClassQuote();
+                                });
                                 fee.append(amount, unit, perClass, enquire);
                                 optionCard.append(fee);
                             });
