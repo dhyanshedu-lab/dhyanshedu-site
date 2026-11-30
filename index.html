@@ -1298,7 +1298,36 @@
             .footer a, .footer-bottom p { font-size:12px; }
         }
     
-</style>
+
+        .ai-solver { padding:88px 0; background:linear-gradient(135deg,#0a1628 0%,#142746 55%,#0f2140 100%); position:relative; overflow:hidden; }
+        .ai-solver::before { content:''; position:absolute; width:440px; height:440px; right:-150px; top:-210px; border-radius:50%; background:radial-gradient(circle,rgba(212,160,23,.13),transparent 70%); pointer-events:none; }
+        .ai-solver-card { position:relative; display:grid; grid-template-columns:1.1fr .9fr; gap:48px; align-items:center; padding:48px; border:1px solid rgba(212,160,23,.25); border-radius:24px; background:linear-gradient(135deg,rgba(26,45,80,.88),rgba(10,22,40,.92)); box-shadow:0 22px 60px rgba(0,0,0,.22); }
+        .ai-solver-copy .section-label { margin-bottom:18px; }
+        .ai-solver-copy h2 { font-size:clamp(30px,4vw,42px); line-height:1.15; font-weight:800; margin:0 0 16px; }
+        .ai-solver-copy h2 .gold { color:var(--accent-gold); }
+        .ai-solver-copy>p { color:var(--text-gray); font-size:15px; line-height:1.8; max-width:610px; margin:0 0 20px; }
+        .ai-solver-benefits { display:grid; grid-template-columns:1fr 1fr; gap:13px 18px; list-style:none; margin:0 0 28px; padding:0; }
+        .ai-solver-benefits li { display:flex; align-items:center; gap:10px; color:#e8edf5; font-size:13px; line-height:1.5; }
+        .ai-solver-benefits i { color:var(--accent-gold-light); width:18px; text-align:center; flex:0 0 18px; }
+        .ai-solver-cta { display:inline-flex; align-items:center; justify-content:center; gap:11px; padding:14px 25px; border-radius:999px; background:var(--gradient-gold); color:var(--primary-dark); font-weight:700; font-size:14px; text-decoration:none; box-shadow:var(--shadow-gold); transition:transform .25s,box-shadow .25s; }
+        .ai-solver-cta:hover { transform:translateY(-3px); box-shadow:0 9px 32px rgba(212,160,23,.32); }
+        .ai-solver-note { display:block; color:rgba(176,184,200,.8); font-size:11px; margin-top:12px; }
+        .ai-solver-preview { max-width:410px; width:100%; justify-self:center; overflow:hidden; border:1px solid rgba(212,160,23,.3); border-radius:18px; background:#fff; box-shadow:0 18px 44px rgba(0,0,0,.3); transform:rotate(1deg); }
+        .ai-preview-top { height:42px; display:flex; align-items:center; gap:6px; padding:0 14px; background:#0a1628; color:#fff; }
+        .ai-preview-top>span { width:7px; height:7px; border-radius:50%; background:#d4a017; opacity:.85; }
+        .ai-preview-top b { margin-left:8px; font-size:10px; font-weight:600; color:#f0c040; letter-spacing:.2px; }
+        .ai-preview-body { padding:25px 25px 27px; color:#1c2a3a; }
+        .ai-preview-label { display:block; color:#8b6a16; font-size:9px; font-weight:800; letter-spacing:1.2px; margin-bottom:10px; }
+        .ai-preview-equation { font-family:Georgia,serif; font-size:27px; font-weight:700; color:#102a43; margin-bottom:17px; }
+        .ai-preview-divider { height:1px; background:#e7ebf0; margin:0 0 18px; }
+        .ai-preview-body p { color:#566679; font-size:12px; line-height:1.6; margin:0 0 13px; }
+        .ai-preview-math { padding:8px 12px; margin:8px 0; border-left:2px solid #d4a017; background:#f7f9fc; color:#173d61; font-family:Georgia,serif; font-size:16px; }
+        .ai-preview-answer { display:flex; align-items:center; gap:8px; margin-top:18px; padding:12px; border-radius:9px; background:#fff8e5; color:#76570d; font-size:14px; font-weight:800; }
+        .ai-preview-answer i { color:#b78912; }
+        @media(max-width:850px) { .ai-solver-card { grid-template-columns:1fr; gap:32px; padding:36px; } .ai-solver-preview { max-width:460px; } }
+        @media(max-width:560px) { .ai-solver { padding:62px 0; } .ai-solver-card { padding:25px 20px; border-radius:18px; } .ai-solver-benefits { grid-template-columns:1fr; gap:11px; } .ai-solver-copy h2 { font-size:30px; } .ai-preview-body { padding:20px; } }
+
+    </style>
 </head>
 <body>
     <!-- ===== NAVBAR (FIXED) ===== -->
@@ -1313,6 +1342,7 @@
             <ul class="nav-links" id="navLinks">
                 <li><a href="#home" onclick="closeMenu()">Home</a></li>
                 <li><a href="#features" onclick="closeMenu()">Features</a></li>
+                <li><a href="#ai-math-solver" onclick="closeMenu()">AI Math Solver</a></li>
                 <li><a href="#courses" onclick="closeMenu()">Courses</a></li>
                 
                 <li><a href="#mentor" onclick="closeMenu()">Mentor</a></li>
@@ -1423,6 +1453,38 @@
                     <div class="feature-icon"><i class="fa-solid fa-comments"></i></div>
                     <h3>Doubt Support</h3>
                     <p>Ask anytime. Learn better. Get your doubts cleared even outside class hours.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="ai-solver" id="ai-math-solver">
+        <div class="section-container">
+            <div class="ai-solver-card">
+                <div class="ai-solver-copy">
+                    <span class="section-label">DhyanshEdu Learning Tools</span>
+                    <h2>Meet Your <span class="gold">AI Math Solver</span></h2>
+                    <p>Stuck on a mathematics problem? Upload a photo or type your question and get a clear, step-by-step solution. Learn the method, understand each step and practise with confidence.</p>
+                    <ul class="ai-solver-benefits">
+                        <li><i class="fa-solid fa-camera"></i> Upload a question photo or screenshot</li>
+                        <li><i class="fa-solid fa-pen-to-square"></i> Type questions directly</li>
+                        <li><i class="fa-solid fa-list-ol"></i> Follow detailed, step-by-step working</li>
+                        <li><i class="fa-solid fa-file-arrow-down"></i> Export your solution as PNG or PDF</li>
+                    </ul>
+                    <a class="ai-solver-cta" href="https://mathwrite.dhyanshedu.com/" target="_blank" rel="noopener noreferrer">Try AI Math Solver <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    <span class="ai-solver-note">Opens the DhyanshEdu AI Math Solver in a new tab</span>
+                </div>
+                <div class="ai-solver-preview" aria-hidden="true">
+                    <div class="ai-preview-top"><span></span><span></span><span></span><b>DhyanshEdu · Math AI</b></div>
+                    <div class="ai-preview-body">
+                        <span class="ai-preview-label">EXAMPLE QUESTION</span>
+                        <div class="ai-preview-equation">x² − 5x + 6 = 0</div>
+                        <div class="ai-preview-divider"></div>
+                        <span class="ai-preview-label">STEP-BY-STEP SOLUTION</span>
+                        <p>Find two numbers whose product is 6 and sum is −5.</p>
+                        <div class="ai-preview-math">x² − 2x − 3x + 6 = 0</div>
+                        <div class="ai-preview-math">(x − 2)(x − 3) = 0</div>
+                        <div class="ai-preview-answer"><i class="fa-solid fa-circle-check"></i> x = 2 or x = 3</div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -1731,6 +1793,7 @@
                     <ul class="footer-links">
                         <li><a href="#home">Home</a></li>
                         <li><a href="#features">Features</a></li>
+                        <li><a href="#ai-math-solver">AI Math Solver</a></li>
                         
                         <li><a href="#mentor">Mentor</a></li>
                         <li><a href="#contact">Contact</a></li>
