@@ -85,6 +85,16 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 .public-nav .nav-login-menu{top:calc(100% + 14px)}
 @media(max-width:1050px){.public-nav{gap:10px}.public-nav>a:not(.nav-enroll),.public-nav .nav-more>summary{font-size:12px}.public-nav .nav-enroll,.public-nav .nav-login>summary{font-size:12px;padding:9px 14px}}
 @media(max-width:760px){.nav{align-items:flex-start;flex-direction:column;gap:12px;padding:14px 0}.public-nav{width:100%;justify-content:flex-start;flex-wrap:wrap;gap:12px 16px}.public-nav .nav-more-menu{top:calc(100% + 8px)}.country-control{margin-bottom:8px}}
+
+/* Conversion-focused hero additions; preserve the existing visual theme */
+.mentor-credibility{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:22px;color:#f4d77f;font-size:12px;font-weight:600}
+.mentor-credibility>i{color:var(--gold2);font-size:15px}
+.mentor-credibility b{color:rgba(255,255,255,.38);font-weight:400}
+.hero-trust-badges{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.hero-trust-badges span{display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border:1px solid rgba(240,192,64,.24);border-radius:999px;background:rgba(255,255,255,.045);color:#e4eaf3;font-size:11px;font-weight:500}
+.hero-trust-badges i{color:var(--gold2)}
+@media(max-width:580px){.mentor-credibility{gap:7px;font-size:11px;line-height:1.8}.hero-trust-badges{display:grid;grid-template-columns:1fr;gap:8px}.hero-trust-badges span{width:fit-content;max-width:100%;font-size:11px}}
+
 </style>
 </head>
 <body>
@@ -96,11 +106,16 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 <main>
 <section class="hero" id="home"><div class="wrap hero-grid"><div>
 <div class="guarantee-pill"><i class="fa-solid fa-shield-heart"></i> 5-Class Money-Back Guarantee</div>
-<span class="eyebrow">A dedicated Maths learning academy</span>
-<h1>Build confidence. <span class="gold">Think clearly.</span> Master Mathematics.</h1>
-<p class="hero-copy">Live, teacher-led online Maths classes for students in Classes 4–12, shaped around each student's school curriculum, learning needs and goals. Choose personal one-to-one support or learn in a small group of just 3–4 students.</p>
-<div class="actions"><a class="btn" href="#assessment"><i class="fa-solid fa-calendar-check"></i> Book a free assessment</a><a class="outline" href="#programmes">Explore programmes</a></div>
-<div class="hero-note"><i class="fa-solid fa-check-circle"></i> Maths only · Curriculum-aware teaching · Online across time zones</div>
+<span class="eyebrow">Expert-led online Maths · Classes 4–12</span>
+<h1>Help Your Child <span class="gold">Understand Maths</span> and Grow in Confidence.</h1>
+<p class="hero-copy">Personalised online Maths classes built around your child's curriculum and goals—with focused 1:1 teaching or small groups of just 3–4 students across India, UAE, UK, Australia and the US.</p>
+<div class="actions"><a class="btn" href="#assessment"><i class="fa-solid fa-calendar-check"></i> Book a free trial class</a><a class="outline" href="#programmes">Explore programmes</a></div>
+<div class="mentor-credibility"><i class="fa-solid fa-award" aria-hidden="true"></i><span>IIT JEE Faculty</span><b>·</b><span>Ex-PW / T.I.M.E.</span><b>·</b><span>5+ Years' Teaching Experience</span></div>
+<div class="hero-trust-badges" aria-label="DhyanshEdu learning benefits">
+<span><i class="fa-solid fa-user-check" aria-hidden="true"></i> Personalised 1:1 Classes</span>
+<span><i class="fa-solid fa-people-group" aria-hidden="true"></i> Small Groups of 3–4</span>
+<span><i class="fa-solid fa-globe" aria-hidden="true"></i> Learn Across 5 Countries</span>
+</div>
 </div>
 <aside class="hero-panel"><h3>Focused learning. Personal attention.</h3><p>A clear, supportive structure that helps students understand concepts—not just memorise steps.</p>
 <div class="benefit"><i class="fa-solid fa-user-graduate"></i><div><strong>One-to-one classes</strong><span>Individual attention and a pace suited to the learner</span></div></div>
