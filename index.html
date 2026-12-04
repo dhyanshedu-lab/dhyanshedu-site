@@ -421,6 +421,45 @@ footer :where(a,button,summary):focus-visible{outline-color:var(--gold)}
  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 
+
+/* DHYANSHEDU GOLD-ONLY BRAND ACCENT OVERRIDES — 2026-12-04 */
+/* Gold is the sole brand accent. Navy, white and cream remain neutral surfaces. */
+:root{--teal:#D4A017;--teal-dark:#A87508}
+header .brand-name span{color:var(--gold2)}
+.public-nav>a:not(.nav-enroll):hover,
+.public-nav .nav-more>summary:hover{color:var(--gold2)}
+.public-nav .nav-enroll,.btn,.fee-enquire,.mobile-cta .mobile-demo{
+ background:linear-gradient(135deg,#D4A017,#F0C040)!important;
+ border-color:#D4A017!important;color:#102B50!important
+}
+.public-nav .nav-enroll:hover,.btn:hover,.fee-enquire:hover,.mobile-cta .mobile-demo:hover{
+ background:#F0C040!important;border-color:#F0C040!important;color:#102B50!important
+}
+.public-nav .nav-login>summary{border-color:#D4A017;color:#A87508!important}
+.public-nav .nav-login>summary:hover{background:rgba(212,160,23,.10);color:#102B50!important}
+.public-nav .nav-more-menu a:hover,.public-nav .nav-login-menu a:hover{
+ background:rgba(212,160,23,.12)!important;color:#8A5A00!important
+}
+.trust-item i,#programmes .card>i,#curricula .eyebrow,
+#fees .guarantee-note i,#approach .step-num,#mentor .section-label,
+#mentor .mentor-title,#testimonials .testimonial-stars,
+#faq .faq-item summary:after,#assessment .contact-detail i{color:#B77B08!important}
+#programmes .eyebrow,#fees .eyebrow,#approach .eyebrow,#faq .eyebrow,#assessment .eyebrow{
+ color:#8A5A00!important;background:rgba(212,160,23,.10)!important;
+ border-color:rgba(180,126,20,.35)!important
+}
+#mentor .mentor-highlight-item .mh-icon{background:rgba(212,160,23,.16);color:#F0C040}
+#mentor .edu-tag{color:#F0C040;border-color:rgba(244,190,69,.35)}
+#testimonials .testimonial-avatar{background:linear-gradient(135deg,#D4A017,#F0C040);color:#102B50}
+#assessment input:focus,#assessment select:focus,#assessment textarea:focus{
+ outline-color:#B77B08;border-color:#B77B08
+}
+:where(a,button,summary,input,select,textarea):focus-visible{outline-color:#B77B08}
+.hero :where(a,button,summary):focus-visible,#mentor :where(a,button,summary):focus-visible,
+footer :where(a,button,summary):focus-visible{outline-color:#F0C040}
+footer a,.mobile-cta .mobile-whatsapp i{color:#F0C040!important}
+.mobile-cta .mobile-whatsapp{background:#fff;color:#102B50}
+
 </style>
 
 <script type="application/ld+json">
