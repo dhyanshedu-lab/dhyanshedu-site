@@ -19,7 +19,7 @@
 <meta name="twitter:image" content="https://dhyanshedu.com/hero-image.png">
 <link rel="canonical" href="https://dhyanshedu.com/">
 <link rel="icon" href="/logo.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <style>
@@ -154,6 +154,36 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 
+
+/* DhyanshEdu conversion refresh: restrained navy, teal and light-grey palette */
+:root{--navy:#142D4E;--blue:#1C3B61;--gold:#20B8A5;--gold2:#20B8A5;--muted:#C7D2DF;--line:rgba(255,255,255,.14);--panel:rgba(255,255,255,.065)}
+body{font-family:Inter,Arial,sans-serif;background:#142D4E}
+h1,h2,h3,.brand-name,.eyebrow,.btn,.outline{font-family:Poppins,Arial,sans-serif}
+.hero{background:radial-gradient(circle at 88% 12%,rgba(32,184,165,.18),transparent 34%),linear-gradient(135deg,#142D4E,#1C3B61)}
+.trust-strip,.soft,.testimonials{background:#102641}
+.card,.fee-card,.testimonial-card,.step{background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.035))}
+.btn{background:#20B8A5;color:#082A32;border:1px solid #20B8A5}
+.btn:hover{background:#55D2C2;color:#082A32}
+.outline{border-color:rgba(255,255,255,.45)}
+.public-nav .nav-enroll,.public-nav .nav-login>summary{background:#20B8A5;color:#082A32!important}
+.hero-note{font-size:12px;color:#E4EDF5}
+.fee-fallback-note{color:#DCE6EF;font-size:13px;line-height:1.7;padding:20px;border:1px dashed var(--line);border-radius:14px}
+.mobile-cta{display:none}
+@media(max-width:580px){
+ body{padding-bottom:76px}
+ .hero{padding:44px 0 40px}
+ h1{font-size:clamp(34px,9vw,44px);letter-spacing:-.8px}
+ .hero-copy{font-size:14px}
+ .actions{display:grid;grid-template-columns:1fr;gap:10px;margin-top:22px}
+ .actions .btn,.actions .outline{width:100%;min-height:48px}
+ .hero-panel{margin-top:6px}
+ .mobile-cta{position:fixed;left:0;right:0;bottom:0;z-index:130;display:grid;grid-template-columns:1.35fr .85fr;gap:9px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(20,45,78,.98);border-top:1px solid rgba(255,255,255,.16);box-shadow:0 -8px 24px rgba(0,0,0,.22)}
+ .mobile-cta a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:999px;text-decoration:none;font-size:12px;font-weight:700}
+ .mobile-cta .mobile-demo{background:#20B8A5;color:#082A32}
+ .mobile-cta .mobile-whatsapp{background:#F5F7FA;color:#142D4E}
+ .whatsapp-float{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 </style>
 
 <script type="application/ld+json">
@@ -185,10 +215,10 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 <section class="hero" id="home"><div class="wrap hero-grid"><div>
 <div class="guarantee-pill"><i aria-hidden="true" class="fa-solid fa-shield-heart"></i> 5-Class Money-Back Guarantee</div>
 <span class="eyebrow">Expert-led online Maths · Classes 4–12</span>
-<h1>Help Your Child <span class="gold">Understand Maths</span> and Grow in Confidence.</h1>
-<p class="hero-copy">Personalised online Maths classes built around your child's curriculum and goals—with focused 1:1 teaching or small groups of just 3–4 students across India, UAE, UK, Australia and the US.</p>
-<div class="actions"><a class="btn" href="#assessment"><i aria-hidden="true" class="fa-solid fa-calendar-check"></i> Book a free trial class</a><a class="outline" href="#programmes">Explore programmes</a></div>
-<div class="mentor-credibility"><i class="fa-solid fa-award" aria-hidden="true"></i><span>IIT JEE Faculty</span><b>·</b><span>Ex-PW / T.I.M.E.</span><b>·</b><span>5+ Years' Teaching Experience</span></div>
+<h1>Make Maths Easier. <span class="gold">Build Confidence.</span> Improve Results.</h1>
+<p class="hero-copy">Live, personalised Maths classes for Classes 4–12. Strengthen concepts, overcome learning gaps and prepare confidently for school and board examinations with one-to-one guidance or small-group learning.</p>
+<div class="actions"><a class="btn" href="#assessment"><i aria-hidden="true" class="fa-solid fa-calendar-check"></i> Book a Free Demo</a><a class="outline" href="#programmes">Explore Classes 4–12</a></div><p class="hero-note"><i aria-hidden="true" class="fa-solid fa-circle-check"></i> Free introductory session · No obligation to enrol</p>
+
 <div class="hero-trust-badges" aria-label="DhyanshEdu learning benefits">
 <span><i class="fa-solid fa-user-check" aria-hidden="true"></i> Personalised 1:1 Classes</span>
 <span><i class="fa-solid fa-people-group" aria-hidden="true"></i> Small Groups of 3–4</span>
@@ -226,17 +256,7 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 <p class="guarantee-note"><i aria-hidden="true" class="fa-solid fa-shield-heart"></i> Not satisfied after your first 5 classes? Get a full refund of your package fee.</p>
 <div class="fee-grid" id="feeGrid">
 <div class="fee-fallback-wrap" id="feeFallback">
-<p class="fee-fallback-note">Indicative placeholders — replace the X values with approved monthly fees. Live country pricing will appear here when available.</p>
-<div class="fee-fallback-scroll">
-<table class="fee-fallback-table">
-<thead><tr><th scope="col">Country</th><th scope="col">Small group<br><span>3–4 students</span></th><th scope="col">One-to-one</th></tr></thead>
-<tbody>
-<tr><th scope="row">India <span>INR</span></th><td>₹X,XXX <small>/ month</small></td><td>₹X,XXX <small>/ month</small></td></tr>
-<tr><th scope="row">UAE <span>AED</span></th><td>AED X,XXX <small>/ month</small></td><td>AED X,XXX <small>/ month</small></td></tr>
-<tr><th scope="row">United Kingdom <span>GBP</span></th><td>£XXX <small>/ month</small></td><td>£XXX <small>/ month</small></td></tr>
-<tr><th scope="row">Australia <span>AUD</span></th><td>A$XXX <small>/ month</small></td><td>A$XXX <small>/ month</small></td></tr>
-<tr><th scope="row">United States <span>USD</span></th><td>US$XXX <small>/ month</small></td><td>US$XXX <small>/ month</small></td></tr>
-</tbody></table></div></div></div>
+<p class="fee-fallback-note">Monthly packages are shown in your selected currency when the live price list is available. If prices are temporarily unavailable, please request a free demo and our team will confirm the current package.</p></div></div>
 </div></section>
 <section class="soft" id="approach"><div class="wrap"><div class="section-head"><span class="eyebrow">A thoughtful learning journey</span><h2>Simple, structured and personal</h2><p>We begin by understanding the learner, then recommend a practical plan that fits their curriculum and schedule.</p></div>
 <div class="steps"><article class="step"><span class="step-num">01 · UNDERSTAND</span><h3>Start with an assessment</h3><p>Discuss the student's current level, school curriculum, strengths and areas that need support.</p></article><article class="step"><span class="step-num">02 · PLAN</span><h3>Find the right class</h3><p>Agree on the learning format, suitable programme, timetable and goals.</p></article><article class="step"><span class="step-num">03 · PROGRESS</span><h3>Learn and improve</h3><p>Attend live lessons, practise between classes and review progress regularly.</p></article></div>
@@ -246,7 +266,7 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
             <div class="section-header">
                 <span class="section-label">Your Educator</span>
                 <h2>Meet Your <span class="gold">Mentor</span></h2>
-                <p>Learn from an experienced Mathematics educator with a proven track record of student success.</p>
+                <p>Learn with a Mathematics educator focused on clear explanations, structured practice and personal guidance.</p>
             </div>
             <div class="mentor-grid mentor-details-only">
                 <div class="mentor-content">
@@ -310,37 +330,31 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
             <div class="section-header">
                 <span class="section-label">Testimonials</span>
                 <h2>What Our <span class="gold">Students Say</span></h2>
-                <p>Real stories from real students who transformed their Maths journey with us.</p>
+                <p>Feedback shared by students and families. Names and score claims will be published only after confirmation.</p>
             </div>
             <div class="testimonials-grid">
                 <div class="testimonial-card">
-                    <div class="testimonial-stars">
-                        <i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i>
-                    </div>
-                    <blockquote>"Mounika ma'am explains concepts so clearly that Maths actually became fun. My scores jumped from 65 to 92 in just 3 months!"</blockquote>
+                    
+                    <blockquote>"Mounika ma'am explains concepts so clearly that Maths actually became fun."</blockquote>
                     <div class="testimonial-author">
                         <div class="testimonial-avatar">A</div>
-                        <div><h3>Aarav S.</h3><p>Class 10 • CBSE</p></div>
+                        <div><h3>Student feedback</h3><p>Class 10 · CBSE</p></div>
                     </div>
                 </div>
                 <div class="testimonial-card">
-                    <div class="testimonial-stars">
-                        <i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i>
-                    </div>
+                    
                     <blockquote>"The doubt support is amazing. I can ask questions anytime, and she responds quickly with detailed explanations. Best decision for my JEE prep!"</blockquote>
                     <div class="testimonial-author">
                         <div class="testimonial-avatar">P</div>
-                        <div><h3>Priya M.</h3><p>Class 12 • JEE Aspirant</p></div>
+                        <div><h3>Student feedback</h3><p>Class 12 · JEE preparation</p></div>
                     </div>
                 </div>
                 <div class="testimonial-card">
-                    <div class="testimonial-stars">
-                        <i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i>
-                    </div>
+                    
                     <blockquote>"As a parent in Australia, I'm impressed with how well the online classes work. My son's confidence in Maths has grown tremendously. Highly recommended!"</blockquote>
                     <div class="testimonial-author">
                         <div class="testimonial-avatar">R</div>
-                        <div><h3>Rachel T.</h3><p>Parent • AUS Curriculum</p></div>
+                        <div><h3>Parent feedback</h3><p>Australia · School Maths</p></div>
                     </div>
                 </div>
             </div>
@@ -468,6 +482,7 @@ function validateEnquiryField(id){const field=document.getElementById(id),value=
 [...requiredEnquiryFields,'email'].forEach(id=>{const field=document.getElementById(id);field.addEventListener('blur',()=>validateEnquiryField(id));field.addEventListener('input',()=>{if(field.classList.contains('field-invalid'))validateEnquiryField(id);});field.addEventListener('change',()=>validateEnquiryField(id));});
 enquiryForm.addEventListener('submit',async e=>{e.preventDefault();const form=e.currentTarget,button=document.getElementById('submitButton'),status=document.getElementById('formMessage'),original=button.innerHTML;status.textContent='';status.style.color='';const invalid=[...requiredEnquiryFields,'email'].filter(id=>!validateEnquiryField(id));if(invalid.length){status.textContent='Please check the highlighted fields.';status.style.color='#ffb0a8';document.getElementById(invalid[0]).focus();return;}button.disabled=true;button.textContent='Submitting…';const code=document.getElementById('country').value;const extra=['Global homepage enquiry','Country: '+countryNames[code],'City / region: '+document.getElementById('city').value.trim(),'Curriculum: '+document.getElementById('curriculum').value,'Exam board / level: '+document.getElementById('exam').value.trim(),'Programme: '+document.getElementById('programme').value,'Parent note: '+document.getElementById('message').value.trim()].filter(x=>!x.endsWith(': ')).join(' | ');const payload={student_name:document.getElementById('studentName').value.trim(),parent_name:document.getElementById('parentName').value.trim(),phone:document.getElementById('phone').value.trim(),email:document.getElementById('email').value.trim(),student_class:document.getElementById('grade').value.trim(),board:document.getElementById('curriculum').value,course_interest:extra,fee_plan_id:'',learning_format:document.getElementById('format').value,source:'public_website',requested_class_count:1};try{const r=await fetch(API+'/api/public/enquiries',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||'We could not submit your enquiry. Please try again.');status.textContent=d.message||'Thank you! Your enquiry has been submitted successfully. Our team will contact you shortly on WhatsApp.';status.style.color='#9be2b0';status.setAttribute('role','status');form.reset();setCurricula('IN');document.getElementById('country').value='';requiredEnquiryFields.forEach(id=>showEnquiryError(id,''));showEnquiryError('email','');}catch(err){status.textContent=err.message+' You can also email dhyanshedu@gmail.com.';status.style.color='#ffb0a8';}finally{button.disabled=false;button.innerHTML=original;}});
 </script>
+<div class="mobile-cta" aria-label="Quick contact"><a class="mobile-demo" href="#assessment">Book Free Demo</a><a class="mobile-whatsapp" href="https://wa.me/918500900658?text=Hi%2C%20I%27d%20like%20a%20free%20Maths%20demo" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>&nbsp; WhatsApp</a></div>
 <a class="whatsapp-float" href="https://wa.me/918500900658?text=Hi%2C%20I%27d%20like%20a%20free%20trial%20Maths%20class" target="_blank" rel="noopener noreferrer" aria-label="Chat with DhyanshEdu on WhatsApp">
 <i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span class="whatsapp-label">Chat on WhatsApp</span>
 </a>
