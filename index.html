@@ -154,6 +154,20 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 
+
+/* Mobile quick-contact bar — buttons only; existing production page styling retained */
+.mobile-cta{display:none}
+@media(max-width:580px){
+ body{padding-bottom:76px}
+ .mobile-cta{position:fixed;left:0;right:0;bottom:0;z-index:130;display:grid;grid-template-columns:1.35fr .85fr;gap:9px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(20,45,78,.98);border-top:1px solid rgba(255,255,255,.16);box-shadow:0 -8px 24px rgba(0,0,0,.22)}
+ .mobile-cta a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:999px;text-decoration:none;font-size:12px;font-weight:700}
+ .mobile-cta .mobile-demo{background:#D4A017;color:#102B50}
+ .mobile-cta .mobile-demo:hover{background:#F0C040}
+ .mobile-cta .mobile-whatsapp{background:#fff;color:#142D4E}
+ .mobile-cta .mobile-whatsapp i{color:#A87508}
+ .whatsapp-float{display:none}
+}
+
 </style>
 
 <script type="application/ld+json">
@@ -468,6 +482,7 @@ function validateEnquiryField(id){const field=document.getElementById(id),value=
 [...requiredEnquiryFields,'email'].forEach(id=>{const field=document.getElementById(id);field.addEventListener('blur',()=>validateEnquiryField(id));field.addEventListener('input',()=>{if(field.classList.contains('field-invalid'))validateEnquiryField(id);});field.addEventListener('change',()=>validateEnquiryField(id));});
 enquiryForm.addEventListener('submit',async e=>{e.preventDefault();const form=e.currentTarget,button=document.getElementById('submitButton'),status=document.getElementById('formMessage'),original=button.innerHTML;status.textContent='';status.style.color='';const invalid=[...requiredEnquiryFields,'email'].filter(id=>!validateEnquiryField(id));if(invalid.length){status.textContent='Please check the highlighted fields.';status.style.color='#ffb0a8';document.getElementById(invalid[0]).focus();return;}button.disabled=true;button.textContent='Submitting…';const code=document.getElementById('country').value;const extra=['Global homepage enquiry','Country: '+countryNames[code],'City / region: '+document.getElementById('city').value.trim(),'Curriculum: '+document.getElementById('curriculum').value,'Exam board / level: '+document.getElementById('exam').value.trim(),'Programme: '+document.getElementById('programme').value,'Parent note: '+document.getElementById('message').value.trim()].filter(x=>!x.endsWith(': ')).join(' | ');const payload={student_name:document.getElementById('studentName').value.trim(),parent_name:document.getElementById('parentName').value.trim(),phone:document.getElementById('phone').value.trim(),email:document.getElementById('email').value.trim(),student_class:document.getElementById('grade').value.trim(),board:document.getElementById('curriculum').value,course_interest:extra,fee_plan_id:'',learning_format:document.getElementById('format').value,source:'public_website',requested_class_count:1};try{const r=await fetch(API+'/api/public/enquiries',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||'We could not submit your enquiry. Please try again.');status.textContent=d.message||'Thank you! Your enquiry has been submitted successfully. Our team will contact you shortly on WhatsApp.';status.style.color='#9be2b0';status.setAttribute('role','status');form.reset();setCurricula('IN');document.getElementById('country').value='';requiredEnquiryFields.forEach(id=>showEnquiryError(id,''));showEnquiryError('email','');}catch(err){status.textContent=err.message+' You can also email dhyanshedu@gmail.com.';status.style.color='#ffb0a8';}finally{button.disabled=false;button.innerHTML=original;}});
 </script>
+<div class="mobile-cta" aria-label="Quick contact"><a class="mobile-demo" href="#assessment">Book Free Demo</a><a class="mobile-whatsapp" href="https://wa.me/918500900658?text=Hi%2C%20I%27d%20like%20a%20free%20Maths%20demo" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>&nbsp; WhatsApp</a></div>
 <a class="whatsapp-float" href="https://wa.me/918500900658?text=Hi%2C%20I%27d%20like%20a%20free%20trial%20Maths%20class" target="_blank" rel="noopener noreferrer" aria-label="Chat with DhyanshEdu on WhatsApp">
 <i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span class="whatsapp-label">Chat on WhatsApp</span>
 </a>
