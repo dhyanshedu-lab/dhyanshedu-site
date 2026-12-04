@@ -184,6 +184,243 @@ h1,h2,h3,.brand-name,.eyebrow,.btn,.outline{font-family:Poppins,Arial,sans-serif
  .whatsapp-float{display:none}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* DHYANSHEDU APPROVED PALETTE A OVERRIDES — 2026-12-04 */
+/* Palette A: navy + brighter teal + restrained gold */
+:root{
+  --navy:#102B50;
+  --blue:#193D68;
+  --teal:#12AFA3;
+  --teal-dark:#087F78;
+  --gold:#F4BE45;
+  --gold2:#F4BE45;
+  --muted:#526579;
+  --line:#DCE6EA;
+  --panel:#FFFFFF;
+  --page-white:#FFFFFF;
+  --page-cream:#FFF9ED;
+  --section-soft:#F0F8F7;
+  --text-dark:#172B43;
+  --text-light:#FFFFFF;
+  --text-light-muted:#DCE7F2;
+}
+html{scroll-padding-top:90px}
+body{font-family:Inter,Arial,sans-serif;background:#fff;color:var(--text-dark);line-height:1.7}
+h1,h2,h3,.brand-name,.eyebrow,.btn,.outline{font-family:Poppins,Arial,sans-serif}
+
+/* Header: white surface, solid Enroll, outlined Login */
+header{background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+.brand,.brand-name{color:var(--navy)}
+.brand-name span{color:var(--teal-dark)}
+.public-nav>a:not(.nav-enroll){color:var(--text-dark)}
+.public-nav>a:not(.nav-enroll):hover{color:var(--teal-dark)}
+.public-nav .nav-more>summary,.public-nav .nav-login>summary{color:var(--text-dark)}
+.public-nav .nav-more-menu,.public-nav .nav-login-menu{
+ background:#fff;border:1px solid var(--line);
+ box-shadow:0 12px 28px rgba(16,43,80,.15)
+}
+.public-nav .nav-more-menu a,.public-nav .nav-login-menu a{color:var(--text-dark)!important}
+.public-nav .nav-more-menu a:hover,.public-nav .nav-login-menu a:hover{
+ background:var(--section-soft)!important;color:var(--teal-dark)!important
+}
+.public-nav .nav-enroll{
+ background:var(--teal);border:1px solid var(--teal);
+ color:var(--navy)!important;font-weight:700
+}
+.public-nav .nav-enroll:hover{background:#55D2C2;border-color:#55D2C2;color:var(--navy)!important}
+.public-nav .nav-login>summary{
+ background:transparent;border:1px solid var(--teal-dark);color:var(--teal-dark)!important
+}
+.public-nav .nav-login>summary:hover{background:var(--section-soft);color:var(--navy)!important}
+
+/* Hero remains dark with a subtle teal glow */
+.hero{
+ background:radial-gradient(circle at 88% 12%,rgba(18,175,163,.20),transparent 34%),
+ linear-gradient(135deg,#102B50 0%,#193D68 100%)
+}
+.hero,.hero h1,.hero h2,.hero h3,.hero-panel,.hero-panel strong{color:#fff}
+.hero .gold,.hero .eyebrow,.hero .guarantee-pill,.hero .hero-note i,.hero .benefit i{color:var(--gold)}
+.hero-copy,.hero-panel>p,.benefit span{color:#DCE7F2}
+.hero-note{color:#E4EDF5}
+.hero-panel{
+ background:rgba(255,255,255,.075);border:1px solid rgba(255,255,255,.18);
+ box-shadow:0 18px 50px rgba(0,0,0,.18)
+}
+.btn,.fee-enquire{background:var(--teal);border:1px solid var(--teal);color:var(--navy);font-weight:700}
+.btn:hover,.fee-enquire:hover{background:#55D2C2;border-color:#55D2C2;color:var(--navy)}
+.outline{color:#fff;border:1px solid rgba(255,255,255,.65)}
+.outline:hover{color:var(--gold);border-color:var(--gold)}
+
+/* Alternating light/dark section backgrounds */
+.trust-strip{background:var(--page-cream);border-bottom:1px solid var(--line)}
+.trust-item{color:var(--text-dark);font-size:14px;font-weight:500}
+.trust-item i{color:var(--teal-dark)}
+#programmes{background:#fff;color:var(--text-dark)}
+#curricula{background:var(--navy);color:#fff}
+#fees{background:var(--page-cream);color:var(--text-dark)}
+#approach{background:#fff;color:var(--text-dark)}
+#mentor{background:linear-gradient(135deg,#102B50,#193D68);color:#fff}
+#testimonials{background:var(--section-soft);color:var(--text-dark)}
+#faq{background:#fff;color:var(--text-dark)}
+#assessment{background:var(--page-cream);color:var(--text-dark)}
+
+/* Light section headings and body copy */
+#programmes h2,#programmes h3,#fees h2,#fees h3,#approach h2,#approach h3,
+#testimonials h2,#testimonials h3,#faq h2,#faq h3,#assessment h2,#assessment h3{color:var(--navy)}
+#programmes p,#fees p,#approach p,#testimonials p,#faq p,#assessment p{color:var(--muted)}
+#programmes .section-head p,#fees .section-head p,#approach .section-head p,
+#testimonials .section-header p,#faq .section-head p{color:var(--muted);font-size:15px}
+#programmes .eyebrow,#fees .eyebrow,#approach .eyebrow,#faq .eyebrow,#assessment .eyebrow{
+ color:var(--teal-dark);background:rgba(18,175,163,.08);border-color:rgba(8,127,120,.25)
+}
+
+/* White programme cards */
+#programmes .card{
+ background:#fff;border:1px solid var(--line);
+ box-shadow:0 8px 24px rgba(16,43,80,.055);
+ transition:transform .2s,box-shadow .2s
+}
+#programmes .card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(16,43,80,.10)}
+#programmes .card h3{color:var(--navy)}
+#programmes .card p{color:var(--muted);font-size:14px}
+#programmes .card>i{color:var(--teal-dark)}
+
+/* Dark curriculum panel */
+#curricula h2,#curricula h3{color:#fff}
+#curricula p,#curricula .section-head p{color:#DCE7F2}
+#curricula .eyebrow{color:var(--gold);background:rgba(244,190,69,.10);border-color:rgba(244,190,69,.35)}
+#curricula .curriculum{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16)}
+#curricula .curriculum h3{color:#fff}
+#curricula .curriculum p{color:#DCE7F2;font-size:13px}
+
+/* Fees: white pricing cards on cream; keep live pricing/API untouched */
+#fees .pricing-head label,#fees .pricing-meta{color:var(--muted)}
+#fees .pricing-head select{background:#fff;color:var(--text-dark);border:1px solid #B9C9D2}
+#fees .guarantee-pill{color:var(--navy);background:rgba(244,190,69,.17);border-color:rgba(180,126,20,.4)}
+#fees .guarantee-note{color:var(--text-dark)}
+#fees .guarantee-note i{color:var(--teal-dark)}
+#fees .fee-card{background:#fff;border:1px solid var(--line);box-shadow:0 8px 24px rgba(16,43,80,.06)}
+#fees .fee-card h3{color:var(--navy)}
+#fees .fee-card .fee-line{color:var(--muted);border-color:var(--line);font-size:13px}
+#fees .fee-card strong{color:var(--navy)}
+#fees .fee-card .fee-duration{color:var(--muted)}
+#fees .fee-empty{background:#fff;color:var(--text-dark);border-color:#B9C9D2;font-size:14px;line-height:1.7}
+#fees .fee-fallback-note{
+ background:#fff;color:var(--text-dark);border:1px solid var(--line);
+ border-left:4px solid var(--teal);border-radius:12px;padding:18px 20px;
+ font-size:14px;line-height:1.7;text-align:left
+}
+#fees .fee-fallback-scroll{background:#fff;border:1px solid var(--line)}
+#fees .fee-fallback-table th,#fees .fee-fallback-table td{border-color:var(--line)}
+#fees .fee-fallback-table thead th{color:var(--teal-dark);background:var(--section-soft)}
+#fees .fee-fallback-table thead th span,#fees .fee-fallback-table tbody th span,
+#fees .fee-fallback-table td small{color:var(--muted)}
+#fees .fee-fallback-table tbody th,#fees .fee-fallback-table td{color:var(--navy)}
+
+/* White learning approach cards */
+#approach .step{background:#fff;border:1px solid var(--line);box-shadow:0 8px 24px rgba(16,43,80,.045)}
+#approach .step-num{color:var(--teal-dark)}
+#approach .step h3{color:var(--navy)}
+#approach .step p{color:var(--muted);font-size:14px}
+
+/* Dark mentor section */
+#mentor h2,#mentor h3{color:#fff}
+#mentor p,#mentor .section-header p,#mentor .mentor-content>p:not(.mentor-title),
+#mentor .mentor-highlight-item p{color:#DCE7F2}
+#mentor .section-label,#mentor .mentor-title{color:var(--gold)}
+#mentor .mentor-highlight-item{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16)}
+#mentor .mentor-highlight-item .mh-icon{background:rgba(18,175,163,.16);color:#55D2C2}
+#mentor .edu-tag{color:var(--gold);background:rgba(244,190,69,.09);border-color:rgba(244,190,69,.3)}
+
+/* Testimonials on soft teal background */
+#testimonials .section-label{color:var(--teal-dark)}
+#testimonials .section-header h2{color:var(--navy)}
+#testimonials .section-header p{color:var(--muted)}
+#testimonials .testimonial-card{background:#fff;border:1px solid var(--line);box-shadow:0 8px 24px rgba(16,43,80,.05)}
+#testimonials .testimonial-card blockquote{color:var(--text-dark);font-size:14px}
+#testimonials .testimonial-author h3{color:var(--navy)}
+#testimonials .testimonial-author p{color:var(--muted)}
+#testimonials .testimonial-avatar{background:var(--teal);color:var(--navy)}
+#testimonials .testimonial-stars{color:#8A5A00}
+
+/* FAQ: white accordion cards */
+#faq .section-head h2{color:var(--navy)}
+#faq .section-head h2 .gold{color:var(--teal-dark)!important}
+#faq .faq-item{background:#fff;border:1px solid var(--line)}
+#faq .faq-item[open]{background:var(--section-soft);border-color:rgba(8,127,120,.35)}
+#faq .faq-item summary{color:var(--navy);font-size:15px}
+#faq .faq-item summary:after{color:var(--teal-dark)}
+#faq .faq-answer,#faq .faq-answer p{color:var(--muted);font-size:14px}
+#faq .faq-answer a{color:var(--teal-dark)}
+
+/* Assessment form */
+#assessment .contact-copy h2{color:var(--navy)}
+#assessment .contact-copy p,#assessment .contact-copy .hint{color:var(--muted)}
+#assessment .contact-detail i{color:var(--teal-dark)}
+#assessment .panel{background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px rgba(16,43,80,.07)}
+#assessment label{color:var(--text-dark);font-size:13px}
+#assessment input,#assessment select,#assessment textarea{
+ background:#fff;color:var(--text-dark);border:1px solid #B9C9D2;
+ font-family:Inter,Arial,sans-serif;font-size:14px
+}
+#assessment input::placeholder,#assessment textarea::placeholder{color:#637487;opacity:1}
+#assessment select option{background:#fff;color:var(--text-dark)}
+#assessment input:focus,#assessment select:focus,#assessment textarea:focus{
+ outline:2px solid var(--teal-dark);outline-offset:2px;border-color:var(--teal-dark)
+}
+#assessment .hint{color:var(--muted);font-size:12px}
+#assessment .field-error{color:#B42318}
+#assessment #globalEnquiryForm .field-invalid{border-color:#B42318}
+#assessment #formMessage{color:var(--text-dark)}
+
+/* Footer stays deep navy */
+footer{background:#0B1F36;border-top:1px solid rgba(255,255,255,.14);color:#DCE7F2}
+footer a{color:#55D2C2}
+footer a:hover{color:var(--gold)}
+
+/* Sticky mobile bar: preserve its structure and position, recolour only */
+.mobile-cta{background:rgba(16,43,80,.98);border-top:1px solid rgba(255,255,255,.16);box-shadow:0 -8px 24px rgba(16,43,80,.2)}
+.mobile-cta .mobile-demo{background:var(--teal);color:var(--navy)}
+.mobile-cta .mobile-demo:hover{background:#55D2C2}
+.mobile-cta .mobile-whatsapp{background:#fff;color:var(--navy)}
+.mobile-cta .mobile-whatsapp i{color:var(--teal-dark)}
+
+/* Compact mobile header: logo + Enroll + Login on first row.
+   Location control styling is intentionally not overridden. */
+@media(max-width:580px){
+ header .nav{
+  display:grid;grid-template-columns:minmax(0,1fr) auto auto;
+  grid-template-areas:"brand enroll login" "more more more" "country country country";
+  align-items:center;gap:8px;min-height:0;padding:9px 0
+ }
+ .brand{grid-area:brand;gap:6px;min-width:0}
+ .brand img{width:32px;height:32px}
+ .brand-name{font-size:16px}
+ .public-nav{display:contents}
+ .public-nav>a:not(.nav-enroll){display:none}
+ .public-nav .nav-enroll{grid-area:enroll;min-height:34px;padding:7px 9px;font-size:10px;white-space:nowrap}
+ .public-nav .nav-login{grid-area:login}
+ .public-nav .nav-login>summary{min-height:34px;padding:7px 9px;font-size:10px;white-space:nowrap}
+ .public-nav .nav-more{grid-area:more;justify-self:start}
+ .public-nav .nav-more>summary{font-size:12px;padding:4px 0}
+ .public-nav .nav-more-menu{top:calc(100% + 6px)}
+ .public-nav .nav-login-menu{top:calc(100% + 6px);right:0;left:auto}
+ .country-control{grid-area:country}
+ .hero-copy{font-size:15px;line-height:1.7}
+ #programmes .card p,#approach .step p,#testimonials .testimonial-card blockquote,#faq .faq-answer{font-size:14px}
+ #assessment input,#assessment select,#assessment textarea{min-height:46px}
+ #assessment textarea{min-height:90px}
+}
+
+/* Keyboard focus and motion preferences */
+:where(a,button,summary,input,select,textarea):focus-visible{outline:3px solid var(--teal-dark);outline-offset:3px}
+.hero :where(a,button,summary):focus-visible,#mentor :where(a,button,summary):focus-visible,
+footer :where(a,button,summary):focus-visible{outline-color:var(--gold)}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+
 </style>
 
 <script type="application/ld+json">
