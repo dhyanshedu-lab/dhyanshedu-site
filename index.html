@@ -115,12 +115,45 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 .whatsapp-float:focus-visible{outline:3px solid #fff;outline-offset:3px}
 @media(max-width:580px){.fee-fallback-table th,.fee-fallback-table td{padding:12px 13px}.whatsapp-float{right:14px;bottom:14px;min-height:52px;padding:0 16px}.whatsapp-float .whatsapp-label{font-size:12px}}
 
+
+/* Accessible FAQ accordion */
+.faq-section{background:#0d1d34;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.faq-list{max-width:900px;margin:0 auto;display:grid;gap:12px}
+.faq-item{border:1px solid rgba(240,192,64,.22);border-radius:14px;background:rgba(255,255,255,.035);overflow:hidden}
+.faq-item[open]{border-color:rgba(240,192,64,.5);background:rgba(255,255,255,.05)}
+.faq-item summary{position:relative;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:19px 22px;cursor:pointer;list-style:none;color:#fff;font-size:14px;font-weight:600}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:after{content:"+";flex:0 0 auto;color:var(--gold2);font-size:23px;font-weight:400;line-height:1}
+.faq-item[open] summary:after{content:"−"}
+.faq-item summary:focus-visible{outline:3px solid var(--gold2);outline-offset:-4px;border-radius:12px}
+.faq-answer{padding:0 22px 20px;color:var(--muted);font-size:13px;line-height:1.8}
+.faq-answer a{color:var(--gold2)}
+@media(max-width:580px){.faq-item summary{padding:16px;font-size:13px}.faq-answer{padding:0 16px 17px;font-size:12px}}
+
 </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"Can we choose class timings that suit our time zone?","acceptedAnswer":{"@type":"Answer","text":"Yes. DhyanshEdu works with families across different countries and time zones. We coordinate class timings with your local time and the teacher’s availability before confirming your schedule."}},
+    {"@type":"Question","name":"What happens if my child misses a class?","acceptedAnswer":{"@type":"Answer","text":"If your child misses a scheduled class, we will arrange a make-up class so they do not miss out on learning. The make-up session will be coordinated with you."}},
+    {"@type":"Question","name":"What if we are not satisfied with the classes?","acceptedAnswer":{"@type":"Answer","text":"Our 5-Class Money-Back Guarantee gives you the option to request a refund if you are not satisfied after the first five classes. No questions asked. The refund covers the remaining unused classes in the package."}},
+    {"@type":"Question","name":"What equipment is needed for online Maths classes?","acceptedAnswer":{"@type":"Answer","text":"Your child will need a laptop, desktop computer or tablet with a reliable internet connection and a quiet place to learn. A working microphone and camera are recommended. Please keep a notebook and pen handy."}},
+    {"@type":"Question","name":"Will I receive updates on my child’s progress?","acceptedAnswer":{"@type":"Answer","text":"Yes. We monitor your child’s understanding and progress during lessons and can share feedback on strengths, areas that need attention and recommended practice. You can also request an update from the teaching team."}},
+    {"@type":"Question","name":"Can my child attend a trial class before enrolling?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can request a free trial Maths class. Our team will contact you to understand your child’s needs and confirm a suitable time and teacher availability."}},
+    {"@type":"Question","name":"Which school curricula do you support?","acceptedAnswer":{"@type":"Answer","text":"We support a range of curricula, including CBSE, ICSE, State Boards, Cambridge International, IGCSE, GCSE, A-Level, International Baccalaureate, Australian curricula and US Common Core. Availability is confirmed based on the student’s grade and learning requirements."}},
+    {"@type":"Question","name":"Should we choose one-to-one or group classes?","acceptedAnswer":{"@type":"Answer","text":"Both formats are available. One-to-one classes provide individual attention and a pace tailored to your child. Small-group classes have 3–4 students and provide collaborative learning. Each monthly package includes 12 classes of 60 minutes each."}}
+  ]
+}
+</script>
+
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="/"><img src="/logo.png" alt="DhyanshEdu Logo"><span class="brand-name">Dhyansh<span>Edu</span></span></a>
-<nav class="navlinks public-nav" aria-label="Main navigation"><a href="#home">Home</a><a href="#fees">Fees</a><a href="https://mathwrite.dhyanshedu.com">AI Math Solver</a><details class="nav-more"><summary>More <i class="fa-solid fa-chevron-down"></i></summary><div class="nav-more-menu"><a href="#curricula">Curricula</a><a href="#fees">Fees</a><a href="#approach">Our approach</a><a href="#mentor">Mentor</a><a href="#testimonials">Reviews</a><a href="#assessment">Contact</a></div></details><a class="nav-enroll" href="#assessment">Enroll Now</a><details class="nav-login"><summary>Login <i class="fa-solid fa-chevron-down"></i></summary><div class="nav-login-menu"><a href="https://portal.dhyanshedu.com/?role=admin" target="_blank" rel="noopener noreferrer">Admin Login</a><a href="https://portal.dhyanshedu.com/?role=teacher" target="_blank" rel="noopener noreferrer">Teacher Login</a><a href="https://portal.dhyanshedu.com/?role=student" target="_blank" rel="noopener noreferrer">Student Login</a></div></details></nav>
+<nav class="navlinks public-nav" aria-label="Main navigation"><a href="#home">Home</a><a href="#fees">Fees</a><a href="https://mathwrite.dhyanshedu.com">AI Math Solver</a><details class="nav-more"><summary>More <i class="fa-solid fa-chevron-down"></i></summary><div class="nav-more-menu"><a href="#curricula">Curricula</a><a href="#fees">Fees</a><a href="#approach">Our approach</a><a href="#mentor">Mentor</a><a href="#testimonials">Reviews</a><a href="#faq">FAQs</a><a href="#assessment">Contact</a></div></details><a class="nav-enroll" href="#assessment">Enroll Now</a><details class="nav-login"><summary>Login <i class="fa-solid fa-chevron-down"></i></summary><div class="nav-login-menu"><a href="https://portal.dhyanshedu.com/?role=admin" target="_blank" rel="noopener noreferrer">Admin Login</a><a href="https://portal.dhyanshedu.com/?role=teacher" target="_blank" rel="noopener noreferrer">Teacher Login</a><a href="https://portal.dhyanshedu.com/?role=student" target="_blank" rel="noopener noreferrer">Student Login</a></div></details></nav>
 <div class="country-control"><label for="countrySelect">Your location</label><select id="countrySelect"><option value="IN">India · INR</option><option value="AE">UAE · AED</option><option value="GB">United Kingdom · GBP</option><option value="AU">Australia · AUD</option><option value="US">United States · USD</option><option value="OTHER">Other / Global</option></select></div>
 </div></header>
 <main>
@@ -288,6 +321,51 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
             </div>
         </div>
     </section>
+
+
+<section class="faq-section" id="faq" aria-labelledby="faq-heading">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">FAQs</span>
+      <h2 id="faq-heading">Frequently Asked <span style="color:var(--gold2)">Questions</span></h2>
+      <p>Helpful answers for parents considering online Maths classes with DhyanshEdu.</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Can we choose class timings that suit our time zone?</summary>
+        <div class="faq-answer"><p>Yes. We work with families across different countries and time zones. We coordinate class timings with your local time and the teacher’s availability before confirming your schedule.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>What happens if my child misses a class?</summary>
+        <div class="faq-answer"><p>If your child misses a scheduled class, we will arrange a <strong>make-up class</strong> so they do not miss out on learning. The make-up session will be coordinated with you.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>What if we are not satisfied with the classes?</summary>
+        <div class="faq-answer"><p>Our <strong>5-Class Money-Back Guarantee</strong> gives you the option to request a refund if you are not satisfied after the first five classes. <strong>No questions asked.</strong> We will refund the remaining unused classes in the package.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>What equipment is needed for online Maths classes?</summary>
+        <div class="faq-answer"><p>Your child will need a laptop, desktop computer or tablet with a reliable internet connection and a quiet place to learn. A working microphone and camera are recommended. Please keep a notebook and pen handy.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Will I receive updates on my child’s progress?</summary>
+        <div class="faq-answer"><p>Yes. We monitor your child’s understanding and progress during lessons and can share feedback on strengths, areas that need attention and recommended practice. You can also request an update from the teaching team.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Can my child attend a trial class before enrolling?</summary>
+        <div class="faq-answer"><p>Yes. You can request a <strong>free trial Maths class</strong>. Our team will contact you to understand your child’s needs and confirm a suitable time and teacher availability.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Which school curricula do you support?</summary>
+        <div class="faq-answer"><p>We support a range of curricula, including CBSE, ICSE, State Boards, Cambridge International, IGCSE, GCSE, A-Level, International Baccalaureate, Australian curricula and US Common Core. Availability is confirmed based on the student’s grade and learning requirements.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Should we choose one-to-one or group classes?</summary>
+        <div class="faq-answer"><p>Both formats are available. <strong>One-to-one classes</strong> provide individual attention and a pace tailored to your child. <strong>Small-group classes</strong> have 3–4 students and encourage collaborative learning. Each monthly package includes 12 classes of 60 minutes each.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
 
 <section id="assessment"><div class="wrap contact-grid"><div class="contact-copy"><span class="eyebrow">Let's get started</span><h2>Book a free Maths assessment</h2><p>Tell us a little about the student. Our team will review the enquiry and contact you to discuss curriculum fit, class format, timetable and availability.</p><p class="contact-detail"><i class="fa-solid fa-envelope"></i> dhyanshedu@gmail.com<br><i class="fa-solid fa-globe"></i> Online classes across selected time zones<br><i class="fa-solid fa-graduation-cap"></i> Maths-focused learning for school and exam goals</p><p class="hint">Submitting an enquiry does not create a paid booking or subscription. Programme placement and availability are confirmed by our team.</p></div>
 <div class="panel"><form id="globalEnquiryForm" novalidate>
