@@ -50,6 +50,7 @@ form{display:grid;gap:13px}.form-row{display:grid;grid-template-columns:1fr 1fr;
 .field-error{display:block;min-height:0;margin-top:5px;color:#ffaaa3;font-size:11px;line-height:1.35}.field-error:empty{display:none}#globalEnquiryForm .field-invalid{border-color:#ff8f86;box-shadow:0 0 0 2px rgba(255,143,134,.12)}#globalEnquiryForm input:focus,#globalEnquiryForm select:focus,#globalEnquiryForm textarea:focus{outline:2px solid rgba(240,192,64,.5);outline-offset:1px}
 
 /* Mentor and student review sections */
+.mentor-media-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}.mentor-media-placeholder{min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:20px;text-align:center;border:1px dashed rgba(240,192,64,.45);border-radius:16px;background:rgba(255,255,255,.035);color:var(--gold2)}.mentor-media-placeholder span{font-size:12px;color:var(--muted)}@media(max-width:580px){.mentor-media-grid{grid-template-columns:1fr}}
 .mentor{padding:76px 0;background:linear-gradient(135deg,#0f2140,#1a2d50);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .mentor .section-container,.testimonials .section-container{width:min(1120px,calc(100% - 40px));margin:0 auto}
 .section-header{text-align:center;max-width:740px;margin:0 auto 34px}
@@ -177,7 +178,7 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
   "mainEntity": [
     {"@type":"Question","name":"Can we choose class timings that suit our time zone?","acceptedAnswer":{"@type":"Answer","text":"Yes. DhyanshEdu works with families across different countries and time zones. We coordinate class timings with your local time and the teacher’s availability before confirming your schedule."}},
     {"@type":"Question","name":"What happens if my child misses a class?","acceptedAnswer":{"@type":"Answer","text":"If your child misses a scheduled class, we will arrange a make-up class so they do not miss out on learning. The make-up session will be coordinated with you."}},
-    {"@type":"Question","name":"What if we are not satisfied with the classes?","acceptedAnswer":{"@type":"Answer","text":"Our 5-Class Money-Back Guarantee gives you the option to request a refund if you are not satisfied after the first five classes. No questions asked. The refund covers the remaining unused classes in the package."}},
+    {"@type":"Question","name":"What if we are not satisfied with the classes?","acceptedAnswer":{"@type":"Answer","text":"If you are not satisfied after the first five classes, we will refund the full package fee."}},
     {"@type":"Question","name":"What equipment is needed for online Maths classes?","acceptedAnswer":{"@type":"Answer","text":"Your child will need a laptop, desktop computer or tablet with a reliable internet connection and a quiet place to learn. A working microphone and camera are recommended. Please keep a notebook and pen handy."}},
     {"@type":"Question","name":"Will I receive updates on my child’s progress?","acceptedAnswer":{"@type":"Answer","text":"Yes. We monitor your child’s understanding and progress during lessons and can share feedback on strengths, areas that need attention and recommended practice. You can also request an update from the teaching team."}},
     {"@type":"Question","name":"Can my child attend a trial class before enrolling?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can request a free trial Maths class. Our team will contact you to understand your child’s needs and confirm a suitable time and teacher availability."}},
@@ -192,12 +193,12 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header><div class="wrap nav">
 <a class="brand" href="/"><img src="/logo.png" alt="DhyanshEdu logo" width="44" height="44" decoding="async"><span class="brand-name">Dhyansh<span>Edu</span></span></a>
-<nav class="navlinks public-nav" aria-label="Main navigation"><a href="#home">Home</a><a href="#fees">Fees</a><a href="https://mathwrite.dhyanshedu.com">AI Math Solver</a><details class="nav-more"><summary>More <i aria-hidden="true" class="fa-solid fa-chevron-down"></i></summary><div class="nav-more-menu"><a href="#curricula">Curricula</a><a href="#fees">Fees</a><a href="#approach">Our approach</a><a href="#mentor">Mentor</a><a href="#testimonials">Reviews</a><a href="#faq">FAQs</a><a href="#assessment">Contact</a></div></details><a class="nav-enroll" href="#assessment">Enroll Now</a><details class="nav-login"><summary>Login <i aria-hidden="true" class="fa-solid fa-chevron-down"></i></summary><div class="nav-login-menu"><a href="https://portal.dhyanshedu.com/?role=admin" target="_blank" rel="noopener noreferrer">Admin Login</a><a href="https://portal.dhyanshedu.com/?role=teacher" target="_blank" rel="noopener noreferrer">Teacher Login</a><a href="https://portal.dhyanshedu.com/?role=student" target="_blank" rel="noopener noreferrer">Student Login</a></div></details></nav>
+<nav class="navlinks public-nav" aria-label="Main navigation"><a href="#home">Home</a><a href="#fees">Fees</a><a href="https://mathwrite.dhyanshedu.com">AI Math Solver</a><details class="nav-more"><summary>More <i aria-hidden="true" class="fa-solid fa-chevron-down"></i></summary><div class="nav-more-menu"><a href="#curricula">Curricula</a><a href="#approach">Our approach</a><a href="#mentor">Mentor</a><a href="#testimonials">Reviews</a><a href="#faq">FAQs</a><a href="#assessment">Contact</a></div></details><a class="nav-enroll" href="#assessment">Enroll Now</a></nav>
 <div class="country-control"><label for="countrySelect">Your location</label><select id="countrySelect"><option value="IN">India · INR</option><option value="AE">UAE · AED</option><option value="GB">United Kingdom · GBP</option><option value="AU">Australia · AUD</option><option value="US">United States · USD</option><option value="OTHER">Other / Global</option></select></div>
 </div></header>
 <main id="main-content">
 <section class="hero" id="home"><div class="wrap hero-grid"><div>
-<div class="guarantee-pill"><i aria-hidden="true" class="fa-solid fa-shield-heart"></i> 5-Class Money-Back Guarantee</div>
+<div class="guarantee-pill"><i aria-hidden="true" class="fa-solid fa-shield-heart"></i> If you are not satisfied after the first five classes, we will refund the full package fee.</div>
 <span class="eyebrow">Expert-led online Maths · Classes 4–12</span>
 <h1>Help Your Child <span class="gold">Understand Maths</span> and Grow in Confidence.</h1>
 <p class="hero-copy">Personalised online Maths classes built around your child's curriculum and goals—with focused 1:1 teaching or small groups of just 3–4 students across India, UAE, UK, Australia and the US.</p>
@@ -209,12 +210,12 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 <span><i class="fa-solid fa-globe" aria-hidden="true"></i> Learn Across 5 Countries</span>
 </div>
 </div>
-<aside class="hero-panel"><h2>Focused learning. Personal attention.</h2><p>A clear, supportive structure that helps students understand concepts—not just memorise steps.</p>
-<div class="benefit"><i aria-hidden="true" class="fa-solid fa-user-graduate"></i><div><strong>One-to-one classes</strong><span>Individual attention and a pace suited to the learner</span></div></div>
-<div class="benefit"><i aria-hidden="true" class="fa-solid fa-users"></i><div><strong>Small groups of 3–4</strong><span>Collaborative learning with room for questions</span></div></div>
-<div class="benefit"><i aria-hidden="true" class="fa-solid fa-book-open"></i><div><strong>School curriculum alignment</strong><span>Lessons adapted to year, grade, board and exam level</span></div></div>
-<div class="benefit"><i aria-hidden="true" class="fa-solid fa-chart-line"></i><div><strong>Progress you can follow</strong><span>Practice, feedback and regular progress updates</span></div></div>
-</aside></div></section>
+<aside class="hero-panel"><h2>Maths lessons with time to ask and practise.</h2><p>Choose an individual class or a small group. Lessons are planned around the student’s school year, curriculum and current topics.</p>
+<div class="benefit"><i aria-hidden="true" class="fa-solid fa-user-graduate"></i><div><strong>One-to-one classes</strong><span>The lesson pace and topic focus are set around one student.</span></div></div>
+<div class="benefit"><i aria-hidden="true" class="fa-solid fa-users"></i><div><strong>Small groups of 3–4</strong><span>Students learn together and have room to ask questions.</span></div></div>
+<div class="benefit"><i aria-hidden="true" class="fa-solid fa-book-open"></i><div><strong>Work linked to the curriculum</strong><span>Topics are selected with the student’s year, grade and exam requirements in mind.</span></div></div>
+<div class="benefit"><i aria-hidden="true" class="fa-solid fa-chart-line"></i><div><strong>Practice and feedback</strong><span>[TODO: Confirm how practice is assigned and how feedback is shared with families.]</span></div></div>
+<div class="benefit"><i aria-hidden="true" class="fa-solid fa-circle-question"></i><div><strong>Doubt support</strong><span>[TODO: Confirm how students submit doubts and the expected response time.]</span></div></div></aside></div></section>
 <div class="trust-strip"><div class="wrap trust-grid"><div class="trust-item"><i aria-hidden="true" class="fa-solid fa-calculator"></i> Mathematics is our focus</div><div class="trust-item"><i aria-hidden="true" class="fa-solid fa-globe"></i> Learning across countries</div><div class="trust-item"><i aria-hidden="true" class="fa-solid fa-chalkboard-user"></i> Live teacher-led classes</div></div></div>
 <section id="programmes"><div class="wrap"><div class="section-head"><span class="eyebrow">Learning programmes</span><h2>Focused Maths support for Classes 4–12</h2><p>From strengthening school fundamentals to mastering advanced topics, learning is planned around the student's current level and next goal.</p></div>
 <div class="cards">
@@ -237,22 +238,22 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 <section id="fees"><div class="wrap"><div class="section-head"><span class="eyebrow">Simple monthly plans</span><h2>Clear fees. Consistent learning.</h2><p>Choose your country to view the published monthly package prices in local currency. Plans include 12 live classes per month.</p></div>
 <div class="pricing-head"><label for="pricingCountry">View monthly fees in</label><select id="pricingCountry"><option value="IN">India · INR</option><option value="AE">UAE · AED</option><option value="GB">United Kingdom · GBP</option><option value="AU">Australia · AUD</option><option value="US">United States · USD</option><option value="OTHER">Other / Global</option></select></div>
 <p class="pricing-meta" id="pricingMeta">12 classes per month · 3 classes per week · 60 minutes per class</p>
-<p class="guarantee-note"><i aria-hidden="true" class="fa-solid fa-shield-heart"></i> Not satisfied after your first 5 classes? Get a full refund of your package fee.</p>
+<p class="guarantee-note"><i aria-hidden="true" class="fa-solid fa-shield-heart"></i> If you are not satisfied after the first five classes, we will refund the full package fee.</p>
 <div class="fee-grid" id="feeGrid">
 <div class="fee-fallback-wrap" id="feeFallback">
-<p class="fee-fallback-note">Indicative placeholders — replace the X values with approved monthly fees. Live country pricing will appear here when available.</p>
+<p class="fee-fallback-note">Monthly prices will be published here once the country-wise packages are confirmed.</p>
 <div class="fee-fallback-scroll">
 <table class="fee-fallback-table">
 <thead><tr><th scope="col">Country</th><th scope="col">Small group<br><span>3–4 students</span></th><th scope="col">One-to-one</th></tr></thead>
 <tbody>
-<tr><th scope="row">India <span>INR</span></th><td>₹X,XXX <small>/ month</small></td><td>₹X,XXX <small>/ month</small></td></tr>
-<tr><th scope="row">UAE <span>AED</span></th><td>AED X,XXX <small>/ month</small></td><td>AED X,XXX <small>/ month</small></td></tr>
-<tr><th scope="row">United Kingdom <span>GBP</span></th><td>£XXX <small>/ month</small></td><td>£XXX <small>/ month</small></td></tr>
-<tr><th scope="row">Australia <span>AUD</span></th><td>A$XXX <small>/ month</small></td><td>A$XXX <small>/ month</small></td></tr>
-<tr><th scope="row">United States <span>USD</span></th><td>US$XXX <small>/ month</small></td><td>US$XXX <small>/ month</small></td></tr>
+<tr><th scope="row">India <span>INR</span></th><td>[TODO: India group monthly fee]</td><td>[TODO: India one-to-one monthly fee]</td></tr>
+<tr><th scope="row">UAE <span>AED</span></th><td>[TODO: UAE group monthly fee]</td><td>[TODO: UAE one-to-one monthly fee]</td></tr>
+<tr><th scope="row">United Kingdom <span>GBP</span></th><td>[TODO: UK group monthly fee]</td><td>[TODO: UK one-to-one monthly fee]</td></tr>
+<tr><th scope="row">Australia <span>AUD</span></th><td>[TODO: Australia group monthly fee]</td><td>[TODO: Australia one-to-one monthly fee]</td></tr>
+<tr><th scope="row">United States <span>USD</span></th><td>[TODO: US group monthly fee]</td><td>[TODO: US one-to-one monthly fee]</td></tr>
 </tbody></table></div></div></div>
 </div></section>
-<section class="soft" id="approach"><div class="wrap"><div class="section-head"><span class="eyebrow">A thoughtful learning journey</span><h2>Simple, structured and personal</h2><p>We begin by understanding the learner, then recommend a practical plan that fits their curriculum and schedule.</p></div>
+<section class="soft" id="approach"><div class="wrap"><div class="section-head"><span class="eyebrow">How classes work</span><h2>A clear plan for each student</h2><p>We begin by understanding the learner, then recommend a practical plan that fits their curriculum and schedule.</p></div>
 <div class="steps"><article class="step"><span class="step-num">01 · UNDERSTAND</span><h3>Start with an assessment</h3><p>Discuss the student's current level, school curriculum, strengths and areas that need support.</p></article><article class="step"><span class="step-num">02 · PLAN</span><h3>Find the right class</h3><p>Agree on the learning format, suitable programme, timetable and goals.</p></article><article class="step"><span class="step-num">03 · PROGRESS</span><h3>Learn and improve</h3><p>Attend live lessons, practise between classes and review progress regularly.</p></article></div>
 </div></section>
 <section class="mentor" id="mentor">
@@ -260,59 +261,23 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
             <div class="section-header">
                 <span class="section-label">Your Educator</span>
                 <h2>Meet Your <span class="gold">Mentor</span></h2>
-                <p>Learn from an experienced Mathematics educator with a proven track record of student success.</p>
+                <p>Read about my teaching roles and the institutions I have worked with.</p>
             </div>
             <div class="mentor-grid mentor-details-only">
                 <div class="mentor-content">
                     <h2>Hi, I'm <span class="gold">Mounika</span></h2>
-                    <p class="mentor-title">Mathematics Faculty & IIT JEE Expert | Bengaluru, Karnataka</p>
-                    <p>Passionate and experienced Mathematics educator with a strong background in preparing students for the IIT JEE examination. I bring concept-first teaching, personalized mentoring, and years of experience across multiple curricula including CBSE and the Australian curriculum.</p>
+                    <p class="mentor-title">Mathematics educator</p>
+                    <p>I teach Mathematics and work with students preparing for school learning and competitive examinations. My teaching roles have included the following institutions and programmes.</p>
                     <div class="mentor-highlights">
-                        <div class="mentor-highlight-item">
-                            <div class="mh-icon"><i aria-hidden="true" class="fa-solid fa-building-columns"></i></div>
-                            <div>
-                                <h3>T.I.M.E.</h3>
-                                <p>JEE Advanced Guest Faculty (2025–Present)</p>
-                            </div>
-                        </div>
-                        <div class="mentor-highlight-item">
-                            <div class="mh-icon"><i aria-hidden="true" class="fa-solid fa-graduation-cap"></i></div>
-                            <div>
-                                <h3>Physics Wallah (PW)</h3>
-                                <p>JEE Doubt Faculty (2024–Present)</p>
-                            </div>
-                        </div>
-                        <div class="mentor-highlight-item">
-                            <div class="mh-icon"><i aria-hidden="true" class="fa-solid fa-shield-halved"></i></div>
-                            <div>
-                                <h3>George Military Institute</h3>
-                                <p>NDA Guest Faculty (2025–Present)</p>
-                            </div>
-                        </div>
-                        <div class="mentor-highlight-item">
-                            <div class="mh-icon"><i aria-hidden="true" class="fa-solid fa-globe"></i></div>
-                            <div>
-                                <h3>Eduflare, Australia</h3>
-                                <p>Online Maths Tutor (2023–Present)</p>
-                            </div>
-                        </div>
-                        <div class="mentor-highlight-item">
-                            <div class="mh-icon"><i aria-hidden="true" class="fa-solid fa-building-columns"></i></div>
-                            <div>
-                                <h3>T.I.M.E Institute</h3>
-                                <p>Full-Time Mathematics Faculty — IIT JEE (2019–2021)</p>
-                            </div>
-                        </div>
+                        <div class="mentor-highlight-item"><div class="mh-icon"><i aria-hidden="true" class="fa-solid fa-building-columns"></i></div><div><h3>T.I.M.E.</h3><p>Full-Time Mathematics Faculty — IIT JEE (2019–2021)</p></div></div>
+                        <div class="mentor-highlight-item"><div class="mh-icon"><i aria-hidden="true" class="fa-solid fa-graduation-cap"></i></div><div><h3>Eduflare, Australia</h3><p>Online Maths Tutor (2023–Present)</p></div></div>
+                        <div class="mentor-highlight-item"><div class="mh-icon"><i aria-hidden="true" class="fa-solid fa-graduation-cap"></i></div><div><h3>Physics Wallah (PW)</h3><p>JEE Doubt Faculty (2024–Present)</p></div></div>
+                        <div class="mentor-highlight-item"><div class="mh-icon"><i aria-hidden="true" class="fa-solid fa-shield-halved"></i></div><div><h3>George Military Institute</h3><p>NDA Guest Faculty (2025–Present)</p></div></div>
+                        <div class="mentor-highlight-item"><div class="mh-icon"><i aria-hidden="true" class="fa-solid fa-building-columns"></i></div><div><h3>T.I.M.E.</h3><p>JEE Advanced Guest Faculty (2025–Present)</p></div></div>
                     </div>
-                    <div class="mentor-education">
-                        <div class="edu-tag">
-                            <i aria-hidden="true" class="fa-solid fa-graduation-cap"></i>
-                            M.Tech — NIT Calicut (2019)
-                        </div>
-                        <div class="edu-tag">
-                            <i aria-hidden="true" class="fa-solid fa-graduation-cap"></i>
-                            B.Tech Electrical — Yogi Vemana University (2017)
-                        </div>
+                    <div class="mentor-media-grid">
+                        <div class="mentor-media-placeholder" role="img" aria-label="Mentor photo placeholder"><strong>Mentor photo</strong><span>[TODO: Add an approved mentor photo]</span></div>
+                        <div class="mentor-media-placeholder" aria-label="Mentor introduction video placeholder"><strong>Introduction video</strong><span>[TODO: Add the approved intro video URL or embed]</span></div>
                     </div>
                 </div>
             </div>
@@ -323,40 +288,14 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
         <div class="section-container">
             <div class="section-header">
                 <span class="section-label">Testimonials</span>
-                <h2>What Our <span class="gold">Students Say</span></h2>
-                <p>Real stories from real students who transformed their Maths journey with us.</p>
+                <h2>Parent and Student Feedback</h2>
+                <p>Parent and student feedback will be added here after the original messages and display details are approved.</p>
             </div>
             <div class="testimonials-grid">
-                <div class="testimonial-card">
-                    <div class="testimonial-stars">
-                        <i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i>
-                    </div>
-                    <blockquote>"Mounika ma'am explains concepts so clearly that Maths actually became fun. My scores jumped from 65 to 92 in just 3 months!"</blockquote>
-                    <div class="testimonial-author">
-                        <div class="testimonial-avatar">A</div>
-                        <div><h3>Aarav S.</h3><p>Class 10 • CBSE</p></div>
-                    </div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="testimonial-stars">
-                        <i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i>
-                    </div>
-                    <blockquote>"The doubt support is amazing. I can ask questions anytime, and she responds quickly with detailed explanations. Best decision for my JEE prep!"</blockquote>
-                    <div class="testimonial-author">
-                        <div class="testimonial-avatar">P</div>
-                        <div><h3>Priya M.</h3><p>Class 12 • JEE Aspirant</p></div>
-                    </div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="testimonial-stars">
-                        <i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i><i aria-hidden="true" class="fa-solid fa-star"></i>
-                    </div>
-                    <blockquote>"As a parent in Australia, I'm impressed with how well the online classes work. My son's confidence in Maths has grown tremendously. Highly recommended!"</blockquote>
-                    <div class="testimonial-author">
-                        <div class="testimonial-avatar">R</div>
-                        <div><h3>Rachel T.</h3><p>Parent • AUS Curriculum</p></div>
-                    </div>
-                </div>
+                <article class="testimonial-card">
+                    <blockquote>[TODO: Add an approved, genuine parent or student message. Only correct grammar; do not change the meaning.]</blockquote>
+                    <div class="testimonial-author"><div class="testimonial-avatar">[TODO]</div><div><h3>[TODO: Name or approved display name]</h3><p>[TODO: Class / grade] · [TODO: Country]</p></div></div>
+                </article>
             </div>
         </div>
     </section>
@@ -380,7 +319,7 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
       </details>
       <details class="faq-item">
         <summary>What if we are not satisfied with the classes?</summary>
-        <div class="faq-answer"><p>Our <strong>5-Class Money-Back Guarantee</strong> gives you the option to request a refund if you are not satisfied after the first five classes. <strong>No questions asked.</strong> We will refund the remaining unused classes in the package.</p></div>
+        <div class="faq-answer"><p>If you are not satisfied after the first five classes, we will refund the full package fee.</p></div>
       </details>
       <details class="faq-item">
         <summary>What equipment is needed for online Maths classes?</summary>
@@ -419,7 +358,7 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 <button class="btn" type="submit" id="submitButton"><i aria-hidden="true" class="fa-solid fa-paper-plane"></i> Request free assessment</button><p id="formMessage" role="status" aria-live="polite"></p>
 </form></div></div></section>
 </main>
-<footer><div class="wrap"><span>© 2026 DhyanshEdu. All rights reserved.</span><span><a href="https://mathwrite.dhyanshedu.com">AI Math Solver</a> · <a href="https://portal.dhyanshedu.com">Student & Teacher Portal</a></span></div></footer>
+<footer><div class="wrap"><span>© 2026 DhyanshEdu. All rights reserved.</span><span><a href="https://mathwrite.dhyanshedu.com">AI Math Solver</a> · <a href="https://portal.dhyanshedu.com/?role=admin" target="_blank" rel="noopener noreferrer">Admin Login</a> · <a href="https://portal.dhyanshedu.com/?role=teacher" target="_blank" rel="noopener noreferrer">Teacher Login</a> · <a href="https://portal.dhyanshedu.com/?role=student" target="_blank" rel="noopener noreferrer">Student Login</a></span></div></footer>
 <script>
 
 // Close navigation dropdowns when the user moves away from them.
@@ -462,7 +401,7 @@ const curricula={
 const labels={primary_4_5:'Foundation Mathematics · Grades 4–5',middle_6_8:'Middle School Mathematics · Grades 6–8',secondary_9_10:'Secondary Mathematics · Grades 9–10',senior_11_12:'Senior Secondary Mathematics · Grades 11–12',jee:'JEE Mathematics'};
 function setCurricula(code){const el=document.getElementById('curriculum');el.replaceChildren(new Option('Select curriculum',''));(curricula[code]||curricula.OTHER).forEach(v=>el.add(new Option(v,v)));}
 function currency(code,minor){const value=Number(minor||0)/100;try{return new Intl.NumberFormat(code==='IN'?'en-IN':code==='AE'?'en-AE':code==='GB'?'en-GB':code==='AU'?'en-AU':code==='US'?'en-US':'en', {style:'currency',currency:currencyNames[code],maximumFractionDigits:0}).format(value);}catch{return currencyNames[code]+' '+Math.round(value).toLocaleString();}}
-async function loadFees(code){const grid=document.getElementById('feeGrid'),meta=document.getElementById('pricingMeta');grid.innerHTML='<div class="fee-empty">Loading published monthly plans…</div>';try{const r=await fetch(API+'/api/public/fee-plans?country='+encodeURIComponent(code));const d=await r.json();if(!r.ok||!d.success||!Array.isArray(d.fee_plans)||!d.fee_plans.length)throw new Error('No published fee plans');const grouped=new Map();d.fee_plans.forEach(p=>{const k=p.programme_code||p.name;if(!grouped.has(k))grouped.set(k,[]);grouped.get(k).push(p);});grid.replaceChildren();grouped.forEach((plans,key)=>{const g=plans.find(x=>x.batch_type==='group'),one=plans.find(x=>x.batch_type==='one_to_one'),duration=plans[0].class_duration_minutes|| (code==='AU'?50:60),count=plans[0].class_count||12;const card=document.createElement('article');card.className='fee-card';const h=document.createElement('h3');h.textContent=labels[key]||plans[0].name;card.append(h);[['Small group',g],['One-to-one',one]].forEach(([name,p])=>{const line=document.createElement('div');line.className='fee-line';const l=document.createElement('span');l.textContent=name;const price=document.createElement('strong');price.textContent=p?currency(code,p.amount_minor_units)+'/mo':'Contact us';line.append(l,price);card.append(line);});const foot=document.createElement('p');foot.className='fee-duration';foot.textContent=count+' classes per month · '+duration+' minutes each';card.append(foot);const enquire=document.createElement('a');enquire.className='fee-enquire';enquire.href='#assessment';enquire.textContent='Enquire';enquire.dataset.country=code;enquire.dataset.programme=key;card.append(enquire);grid.append(card);});meta.textContent=(d.fee_plans[0].class_count||12)+' classes per month · '+(code==='AU'?50:(d.fee_plans[0].class_duration_minutes||60))+' minutes per class · '+(currencyNames[code]||'');}catch(e){const fallback=document.getElementById('feeFallback');if(fallback){fallback.hidden=false;}else{grid.innerHTML='<div class="fee-empty">Monthly fees for '+(countryNames[code]||'this location')+' are being finalised. Please send an enquiry and our team will share the applicable package and availability.</div>';}meta.textContent='Indicative placeholders shown · 12 classes per month';}}
+async function loadFees(code){const grid=document.getElementById('feeGrid'),meta=document.getElementById('pricingMeta');grid.innerHTML='<div class="fee-empty">Loading published monthly plans…</div>';try{const r=await fetch(API+'/api/public/fee-plans?country='+encodeURIComponent(code));const d=await r.json();if(!r.ok||!d.success||!Array.isArray(d.fee_plans)||!d.fee_plans.length)throw new Error('No published fee plans');const grouped=new Map();d.fee_plans.forEach(p=>{const k=p.programme_code||p.name;if(!grouped.has(k))grouped.set(k,[]);grouped.get(k).push(p);});grid.replaceChildren();grouped.forEach((plans,key)=>{const g=plans.find(x=>x.batch_type==='group'),one=plans.find(x=>x.batch_type==='one_to_one'),duration=plans[0].class_duration_minutes|| (code==='AU'?50:60),count=plans[0].class_count||12;const card=document.createElement('article');card.className='fee-card';const h=document.createElement('h3');h.textContent=labels[key]||plans[0].name;card.append(h);[['Small group',g],['One-to-one',one]].forEach(([name,p])=>{const line=document.createElement('div');line.className='fee-line';const l=document.createElement('span');l.textContent=name;const price=document.createElement('strong');price.textContent=p?currency(code,p.amount_minor_units)+'/mo':'Contact us';line.append(l,price);card.append(line);});const foot=document.createElement('p');foot.className='fee-duration';foot.textContent=count+' classes per month · '+duration+' minutes each';card.append(foot);const enquire=document.createElement('a');enquire.className='fee-enquire';enquire.href='#assessment';enquire.textContent='Enquire';enquire.dataset.country=code;enquire.dataset.programme=key;card.append(enquire);grid.append(card);});meta.textContent=(d.fee_plans[0].class_count||12)+' classes per month · '+(code==='AU'?50:(d.fee_plans[0].class_duration_minutes||60))+' minutes per class · '+(currencyNames[code]||'');}catch(e){const fallback=document.getElementById('feeFallback');if(fallback){fallback.hidden=false;}else{grid.innerHTML='<div class="fee-empty">Monthly fees for '+(countryNames[code]||'this location')+' are being finalised. Please send an enquiry and our team will share the applicable package and availability.</div>';}meta.textContent='Fees are being confirmed · 12 classes per month';}}
 function changeCountry(code){document.getElementById('countrySelect').value=code;document.getElementById('pricingCountry').value=code;document.getElementById('country').value=code;setCurricula(code);loadFees(code);}
 function rememberCountry(code){try{localStorage.setItem('dhyanshedu_country',code);localStorage.setItem('dhyanshedu_country_source','manual');}catch(_){}}
 document.getElementById('countrySelect').addEventListener('change',e=>{rememberCountry(e.target.value);changeCountry(e.target.value);});
