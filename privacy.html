@@ -64,7 +64,7 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 
 <section id="processors"><h2><i class="fa-solid fa-server" aria-hidden="true"></i>Service providers we use</h2>
 <p>We use trusted third-party services to run DhyanshEdu. They process information only as needed to provide their services:</p>
-<ul><li><strong>Cloudflare</strong> – hosting, our website API and storage for enquiry records and files.</li><li><strong>Supabase</strong> – authentication (login) for the Student &amp; Teacher Portal.</li><li><strong>AI Math Solver</strong> (<a href="https://mathwrite.dhyanshedu.com">mathwrite.dhyanshedu.com</a>) – processes typed or uploaded maths problems to produce solutions. It uses the visitor's IP address for rate limiting (to stop excessive requests) and records it with usage data. Submitted problems are sent to AI providers (currently Groq, with Google Gemini as a fallback) to generate the solution.</li></ul>
+<ul><li><strong>Cloudflare</strong> – hosting, our website API and storage for enquiry records and files.</li><li><strong>Supabase</strong> – authentication (login) for the Student &amp; Teacher Portal.</li><li><strong>AI Math Solver</strong> (<a href="https://mathwrite.dhyanshedu.com">mathwrite.dhyanshedu.com</a>) – processes typed or uploaded maths problems to produce solutions. For rate limiting (to stop excessive requests), it stores a one-way SHA-256 hash of the visitor's IP address and records that hash with usage data. Submitted problems are sent to AI providers (currently Groq, with Google Gemini as a fallback) to generate the solution.</li></ul>
 </section>
 
 <section id="children"><h2><i class="fa-solid fa-children" aria-hidden="true"></i>Children's privacy</h2>
