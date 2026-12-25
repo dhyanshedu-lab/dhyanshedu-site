@@ -7,7 +7,10 @@
   <meta name="description" content="Live online Maths classes for students across the UAE. CBSE, ICSE, British, IB, American and UAE MOE curriculum support for Grades 4–12. Book a free assessment with DhyanshEdu.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://dhyanshedu.com/uae/">
-  <link rel="icon" type="image/png" href="/logo.png">
+<link rel="alternate" hreflang="en-IN" href="https://dhyanshedu.com/">
+<link rel="alternate" hreflang="en-AE" href="https://dhyanshedu.com/uae/">
+<link rel="alternate" hreflang="x-default" href="https://dhyanshedu.com/">
+  <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -78,33 +81,109 @@
     footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
     @media(max-width:800px){.hero-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:65px 0}.cards{grid-template-columns:1fr 1fr}.navlinks>a:not(.btn){display:none}}
     @media(max-width:560px){.cards,.form-row{grid-template-columns:1fr}.wrap{width:min(100% - 30px,1120px)}.hero-panel,.panel{padding:21px}.nav{height:68px}.brand{font-size:19px}}
-  </style>
+  
+/* Mobile navigation toggle (below 850px) */
+.nav-toggle{display:none;align-items:center;justify-content:center;gap:8px;min-width:44px;min-height:44px;padding:8px 12px;border:1px solid rgba(240,192,64,.55);border-radius:10px;background:rgba(20,41,74,.85);color:var(--gold2);font:600 13px Poppins,Arial,sans-serif;cursor:pointer}
+.nav-toggle .nav-toggle-bars{display:inline-flex;flex-direction:column;gap:4px;width:20px}
+.nav-toggle .nav-toggle-bars span{display:block;height:2px;width:100%;background:currentColor;border-radius:2px}
+.nav-toggle[aria-expanded="true"] .nav-toggle-bars span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] .nav-toggle-bars span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] .nav-toggle-bars span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+@media(max-width:850px){
+.nav{flex-wrap:wrap;align-items:center;height:auto;min-height:68px;padding:10px 0}
+.nav-toggle{display:inline-flex;margin-left:auto}
+header .navlinks.site-nav{display:none;width:100%;flex-direction:column;align-items:stretch;flex-wrap:nowrap;gap:4px;padding:10px 0 6px}
+header .navlinks.site-nav.is-open{display:flex}
+header .navlinks.site-nav>a,header .navlinks .login-menu>summary{display:flex!important;align-items:center;justify-content:flex-start;width:100%;min-height:44px;padding:10px 12px!important;font-size:15px!important;border-radius:10px}
+header .navlinks.site-nav a.btn{justify-content:center!important}
+header .navlinks .login-dropdown{position:static;box-shadow:none;margin:2px 0 6px 12px;min-width:0}
+header .navlinks .login-dropdown a{min-height:42px;display:flex!important;align-items:center;font-size:14px!important}
+}
+.site-footer-links{display:flex;flex-wrap:wrap;gap:6px 4px;align-items:center}
+.site-footer-links a{padding:4px 2px;color:var(--gold2)}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:1000;padding:10px 15px;border-radius:8px;background:var(--gold2);color:var(--navy);font-weight:700}
+.skip-link:focus{top:12px}
+:where(a,button,summary,input,select,textarea,[tabindex]):focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+.guarantee-note{display:flex;justify-content:center;align-items:center;gap:8px;margin:22px auto 0;color:#dce4f0;font-size:13px;text-align:center}
+.guarantee-note i{color:var(--gold2)}
+.whatsapp-inline{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:10px 18px;border-radius:999px;background:#25D366;color:#062b16;font-weight:700;text-decoration:none;font-size:14px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+<meta name="theme-color" content="#0a1628">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DhyanshEdu">
+<meta property="og:title" content="Online Maths Classes for UAE Students | DhyanshEdu">
+<meta property="og:description" content="Live online Maths classes for students across the UAE. CBSE, ICSE, British, IB, American and UAE MOE curriculum support for Grades 4–12. Book a free assessment with DhyanshEdu.">
+<meta property="og:url" content="https://dhyanshedu.com/uae/">
+<meta property="og:image" content="https://dhyanshedu.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DhyanshEdu online Mathematics learning">
+<meta property="og:locale" content="en_AE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Online Maths Classes for UAE Students | DhyanshEdu">
+<meta name="twitter:description" content="Live online Maths classes for students across the UAE. CBSE, ICSE, British, IB, American and UAE MOE curriculum support for Grades 4–12. Book a free assessment with DhyanshEdu.">
+<meta name="twitter:image" content="https://dhyanshedu.com/og-image.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "@id": "https://dhyanshedu.com/#organization",
+  "name": "DhyanshEdu",
+  "url": "https://dhyanshedu.com/uae/",
+  "logo": "https://dhyanshedu.com/logo.png",
+  "image": "https://dhyanshedu.com/og-image.jpg",
+  "description": "Live, teacher-led online Mathematics classes for students in the UAE, Grades 4–12, across British, IB, American, UAE MOE, CBSE and ICSE curricula.",
+  "email": "dhyanshedu@gmail.com",
+  "telephone": "+91 85009 00658",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "telephone": "+91 85009 00658",
+    "email": "dhyanshedu@gmail.com",
+    "availableLanguage": [
+      "English"
+    ]
+  },
+  "areaServed": [
+    "IN",
+    "AE",
+    "GB",
+    "AU",
+    "US"
+  ]
+}
+</script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="/uae/"><img src="/logo.png" alt="DhyanshEdu logo">Dhyansh<span>Edu</span></a>
-    <nav class="navlinks" aria-label="Main navigation">
-      <a href="#programmes">Programmes</a><a href="#fees">Fees</a><a href="#approach">Our approach</a><details class="login-menu"><summary class="login-link">Login <i class="fa-solid fa-chevron-down"></i></summary><div class="login-dropdown"><a href="https://portal.dhyanshedu.com/?role=admin" target="_blank" rel="noopener noreferrer">Admin Login</a><a href="https://portal.dhyanshedu.com/?role=teacher" target="_blank" rel="noopener noreferrer">Teacher Login</a><a href="https://portal.dhyanshedu.com/?role=student" target="_blank" rel="noopener noreferrer">Student Login</a></div></details><a class="btn" href="#assessment">Free assessment</a>
+    <a class="brand" href="/uae/"><img src="/logo.png" alt="DhyanshEdu logo" width="42" height="42" decoding="async">Dhyansh<span>Edu</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu"><span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span><span>Menu</span></button>
+<nav class="navlinks site-nav" id="primaryNav" aria-label="Main navigation">
+      <a href="#programmes">Programmes</a><a href="#fees">Fees</a><a href="#approach">Our approach</a>
+<a href="/">All countries</a>
+<a href="https://mathwrite.dhyanshedu.com">AI Math Solver</a><details class="login-menu"><summary class="login-link">Login <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><div class="login-dropdown"><a href="https://portal.dhyanshedu.com/?role=admin" target="_blank" rel="noopener noreferrer">Admin Login</a><a href="https://portal.dhyanshedu.com/?role=teacher" target="_blank" rel="noopener noreferrer">Teacher Login</a><a href="https://portal.dhyanshedu.com/?role=student" target="_blank" rel="noopener noreferrer">Student Login</a></div></details><a class="btn" href="#assessment">Free assessment</a>
     </nav>
   </div>
 </header>
-<main>
+<main id="main-content">
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
         <span class="eyebrow">For families across the UAE</span>
         <h1>Build stronger foundations in <span class="gold">Mathematics.</span></h1>
         <p>Live, teacher-led online Maths classes for students in the UAE. Whether your child studies CBSE, ICSE, British, IB, American or UAE MOE, we adapt lessons to their school curriculum, year level and learning goals.</p>
-        <div class="actions"><a class="btn" href="#assessment"><i class="fa-solid fa-calendar-check"></i> Book a free assessment</a><a class="outline" href="#fees">Explore programmes</a></div>
+        <div class="actions"><a class="btn" href="#assessment"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Book a free assessment</a><a class="outline" href="#fees">Explore programmes</a></div>
       </div>
       <aside class="hero-panel">
-        <h3>Maths-focused learning. Personal attention.</h3>
+        <h2 style="font-size:20px;margin-bottom:12px">Maths-focused learning. Personal attention.</h2>
         <ul>
-          <li><i class="fa-solid fa-user"></i> One-to-one online classes</li>
-          <li><i class="fa-solid fa-users"></i> Small groups of 3–4 students</li>
-          <li><i class="fa-solid fa-clock"></i> Timings coordinated for UAE families</li>
-          <li><i class="fa-solid fa-chart-line"></i> Concept clarity and regular practice</li>
+          <li><i class="fa-solid fa-user" aria-hidden="true"></i> One-to-one online classes</li>
+          <li><i class="fa-solid fa-users" aria-hidden="true"></i> Small groups of 3–4 students</li>
+          <li><i class="fa-solid fa-clock" aria-hidden="true"></i> Timings coordinated for UAE families</li>
+          <li><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Concept clarity and regular practice</li>
         </ul>
       </aside>
     </div>
@@ -113,18 +192,18 @@
     <div class="wrap">
       <div class="section-head"><span class="eyebrow">Learning programmes</span><h2>Maths support across UAE school pathways</h2><p>Tell us the curriculum, year or grade, subject and exam board. We support students across curricula, with lessons adapted to their actual school syllabus and examination requirements.</p></div>
       <div class="cards">
-        <article class="card"><i class="fa-solid fa-calculator"></i><h3>Foundation Maths · Grades 4–5</h3><p>Build confidence in number skills, arithmetic, fractions, decimals, geometry and mathematical reasoning.</p></article>
-        <article class="card"><i class="fa-solid fa-shapes"></i><h3>Middle School Maths · Grades 6–8</h3><p>Strengthen algebra, ratios, percentages, geometry, statistics and problem-solving skills.</p></article>
-        <article class="card"><i class="fa-solid fa-square-root-variable"></i><h3>Secondary Maths · Grades 9–10</h3><p>Curriculum-aligned support for school Maths, GCSE, IGCSE and other secondary examinations.</p></article>
-        <article class="card"><i class="fa-solid fa-infinity"></i><h3>Senior Secondary Maths · Grades 11–12</h3><p>Build deeper understanding in advanced algebra, trigonometry, calculus and exam-focused topics.</p></article>
-        <article class="card"><i class="fa-solid fa-trophy"></i><h3>JEE Mathematics</h3><p>Advanced concepts, structured problem-solving, practice and entrance-exam preparation.</p></article>
-        <article class="card"><i class="fa-solid fa-users"></i><h3>Choose your learning format</h3><p>One-to-one lessons or small groups of up to four students, subject to suitable batch availability.</p></article>
+        <article class="card"><i class="fa-solid fa-calculator" aria-hidden="true"></i><h3>Foundation Maths · Grades 4–5</h3><p>Build confidence in number skills, arithmetic, fractions, decimals, geometry and mathematical reasoning.</p></article>
+        <article class="card"><i class="fa-solid fa-shapes" aria-hidden="true"></i><h3>Middle School Maths · Grades 6–8</h3><p>Strengthen algebra, ratios, percentages, geometry, statistics and problem-solving skills.</p></article>
+        <article class="card"><i class="fa-solid fa-square-root-variable" aria-hidden="true"></i><h3>Secondary Maths · Grades 9–10</h3><p>Curriculum-aligned support for school Maths, GCSE, IGCSE and other secondary examinations.</p></article>
+        <article class="card"><i class="fa-solid fa-infinity" aria-hidden="true"></i><h3>Senior Secondary Maths · Grades 11–12</h3><p>Build deeper understanding in advanced algebra, trigonometry, calculus and exam-focused topics.</p></article>
+        <article class="card"><i class="fa-solid fa-trophy" aria-hidden="true"></i><h3>JEE Mathematics</h3><p>Advanced concepts, structured problem-solving, practice and entrance-exam preparation.</p></article>
+        <article class="card"><i class="fa-solid fa-users" aria-hidden="true"></i><h3>Choose your learning format</h3><p>One-to-one lessons or small groups of up to four students, subject to suitable batch availability.</p></article>
       </div>
       <div class="section-head" style="margin-top:42px;margin-bottom:24px"><h2>Support for different school curricula</h2><p>Lessons are adapted to the student's actual syllabus, year level and exam requirements.</p></div>
       <div class="cards">
-        <article class="card"><i class="fa-solid fa-book-open"></i><h3>British curriculum</h3><p>Maths support across Key Stage 3, GCSE / IGCSE and A Level. Share the exam board—such as Cambridge or Pearson Edexcel—and subject level.</p></article>
-        <article class="card"><i class="fa-solid fa-globe"></i><h3>International Baccalaureate</h3><p>Maths support for MYP and Diploma Programme. Tell us the student's level (SL or HL) and current topics.</p></article>
-        <article class="card"><i class="fa-solid fa-school"></i><h3>American & UAE pathways</h3><p>Grade-level Maths support for American-curriculum and UAE Ministry of Education students, based on their school syllabus.</p></article>
+        <article class="card"><i class="fa-solid fa-book-open" aria-hidden="true"></i><h3>British curriculum</h3><p>Maths support across Key Stage 3, GCSE / IGCSE and A Level. Share the exam board—such as Cambridge or Pearson Edexcel—and subject level.</p></article>
+        <article class="card"><i class="fa-solid fa-globe" aria-hidden="true"></i><h3>International Baccalaureate</h3><p>Maths support for MYP and Diploma Programme. Tell us the student's level (SL or HL) and current topics.</p></article>
+        <article class="card"><i class="fa-solid fa-school" aria-hidden="true"></i><h3>American & UAE pathways</h3><p>Grade-level Maths support for American-curriculum and UAE Ministry of Education students, based on their school syllabus.</p></article>
       </div>
     </div>
   </section>
@@ -134,9 +213,9 @@
         <div class="cities"><span>British: KS3 · GCSE · IGCSE · A Level</span><span>IB: MYP · DP (SL / HL)</span><span>American: Grade · AP</span><span>UAE MOE</span><span>CBSE · ICSE</span><span>Other curricula on request</span></div>
       </div>
       <div class="cards">
-        <article class="card"><i class="fa-solid fa-bullseye"></i><h3>Understand the gaps</h3><p>Begin with a conversation about current topics, strengths and areas where support is needed.</p></article>
-        <article class="card"><i class="fa-solid fa-chalkboard-user"></i><h3>Choose the right format</h3><p>Discuss individual attention or a small group of 3–4 students, subject to availability.</p></article>
-        <article class="card"><i class="fa-solid fa-calendar-days"></i><h3>Plan UAE-friendly sessions</h3><p>We coordinate suitable class timings with your family in UAE local time.</p></article>
+        <article class="card"><i class="fa-solid fa-bullseye" aria-hidden="true"></i><h3>Understand the gaps</h3><p>Begin with a conversation about current topics, strengths and areas where support is needed.</p></article>
+        <article class="card"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i><h3>Choose the right format</h3><p>Discuss individual attention or a small group of 3–4 students, subject to availability.</p></article>
+        <article class="card"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i><h3>Plan UAE-friendly sessions</h3><p>We coordinate suitable class timings with your family in UAE local time.</p></article>
       </div>
     </div>
   </section>
@@ -149,14 +228,15 @@
         <p>Each monthly plan includes 12 live classes of 60 minutes each, practice assignments and a monthly progress update. Small groups have a maximum of four students. All fees are in UAE dirhams (AED).</p>
       </div>
       <div class="cards" id="uae-fee-grid">
-        <article class="card"><i class="fa-solid fa-calculator"></i><h3>Foundation Maths · Grades 4–5</h3><p>Small group <strong>AED 300/month</strong><br>One-to-one <strong>AED 390/month</strong></p></article>
-        <article class="card"><i class="fa-solid fa-book-open"></i><h3>Middle School Maths · Grades 6–8</h3><p>Small group <strong>AED 360/month</strong><br>One-to-one <strong>AED 470/month</strong></p></article>
-        <article class="card"><i class="fa-solid fa-square-root-variable"></i><h3>Secondary Maths · Grades 9–10</h3><p>Small group <strong>AED 420/month</strong><br>One-to-one <strong>AED 550/month</strong></p></article>
-        <article class="card"><i class="fa-solid fa-infinity"></i><h3>Senior Secondary Maths · Grades 11–12</h3><p>Small group <strong>AED 480/month</strong><br>One-to-one <strong>AED 625/month</strong></p></article>
-        <article class="card"><i class="fa-solid fa-trophy"></i><h3>JEE Mathematics</h3><p>Small group <strong>AED 600/month</strong><br>One-to-one <strong>AED 780/month</strong></p></article>
-        <article class="card"><i class="fa-solid fa-calendar-check"></i><h3>What's included?</h3><p>3 classes per week · 60 minutes per class · 12 classes per month · Practice assignments · Monthly progress update</p></article>
+        <article class="card"><i class="fa-solid fa-calculator" aria-hidden="true"></i><h3>Foundation Maths · Grades 4–5</h3><p>Small group <strong>AED 300/month</strong><br>One-to-one <strong>AED 390/month</strong></p></article>
+        <article class="card"><i class="fa-solid fa-book-open" aria-hidden="true"></i><h3>Middle School Maths · Grades 6–8</h3><p>Small group <strong>AED 360/month</strong><br>One-to-one <strong>AED 470/month</strong></p></article>
+        <article class="card"><i class="fa-solid fa-square-root-variable" aria-hidden="true"></i><h3>Secondary Maths · Grades 9–10</h3><p>Small group <strong>AED 420/month</strong><br>One-to-one <strong>AED 550/month</strong></p></article>
+        <article class="card"><i class="fa-solid fa-infinity" aria-hidden="true"></i><h3>Senior Secondary Maths · Grades 11–12</h3><p>Small group <strong>AED 480/month</strong><br>One-to-one <strong>AED 625/month</strong></p></article>
+        <article class="card"><i class="fa-solid fa-trophy" aria-hidden="true"></i><h3>JEE Mathematics</h3><p>Small group <strong>AED 600/month</strong><br>One-to-one <strong>AED 780/month</strong></p></article>
+        <article class="card"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i><h3>What's included?</h3><p>3 classes per week · 60 minutes per class · 12 classes per month · Practice assignments · Monthly progress update</p></article>
       </div>
       <p class="hint" style="text-align:center;margin-top:22px">Monthly fees cover 12 live classes of 60 minutes each. Groups require suitable enrolment and timetable availability. Final placement is confirmed after a free assessment.</p>
+<p class="guarantee-note"><i class="fa-solid fa-shield-heart" aria-hidden="true"></i> Not satisfied after your first 5 classes? Get a 100% refund of your package fee, even after completing the first 5 classes.</p>
     </div>
   </section>
   <section id="assessment">
@@ -165,7 +245,7 @@
         <span class="eyebrow">Start with a conversation</span>
         <h2 style="font-size:34px;line-height:1.2;margin-top:16px">Book a free learning assessment</h2>
         <p>Share the student's curriculum, year or grade, subject and exam details. Our team will review the enquiry and contact you to discuss suitable support and availability.</p>
-        <p class="detail"><i class="fa-solid fa-envelope gold"></i> &nbsp;dhyanshedu@gmail.com<br><i class="fa-solid fa-phone gold"></i> &nbsp;+91 88977 04971</p>
+        <p class="detail"><i class="fa-solid fa-envelope gold" aria-hidden="true"></i> &nbsp;dhyanshedu@gmail.com<br><i class="fa-brands fa-whatsapp gold" aria-hidden="true"></i> &nbsp;<a href="https://wa.me/918500900658?text=Hi%2C%20I%27d%20like%20a%20free%20Maths%20demo%20for%20my%20child%20in%20the%20UAE" target="_blank" rel="noopener noreferrer">WhatsApp: +91 85009 00658</a></p>
         <p class="hint">Online Maths classes are delivered from India. Session timings are coordinated with UAE families.</p>
       </div>
       <div class="panel">
@@ -190,14 +270,14 @@
           <div><label for="format">Preferred class format</label><select id="format"><option value="">Not sure yet</option><option value="one_to_one">One-to-one</option><option value="group">Small group (3–4 students)</option></select></div>
           <div><label for="message">Anything you'd like us to know? (optional)</label><textarea id="message" maxlength="500" placeholder="Learning goals, preferred UAE timings or questions"></textarea></div>
           <p class="hint">Classes are planned for 3 days per week, with 60-minute sessions (approximately 12 classes per month). No payment is required to submit this enquiry. Fees and availability will be discussed directly.</p>
-          <button class="btn" type="submit" id="submitButton"><i class="fa-solid fa-paper-plane"></i> Request free assessment</button>
+          <button class="btn" type="submit" id="submitButton"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Request free assessment</button>
           <p id="formMessage" role="status" aria-live="polite"></p>
         </form>
       </div>
     </div>
   </section>
 </main>
-<footer><div class="wrap"><span>© 2026 DhyanshEdu. All rights reserved.</span><span><a href="/">Visit DhyanshEdu India</a> · <a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms</a></span></div></footer>
+<footer><div class="wrap"><span>© 2026 DhyanshEdu. All rights reserved.</span><span><span class="site-footer-links"><a href="/">Home</a> · <a href="/uae/">UAE</a> · <a href="https://portal.dhyanshedu.com">Student &amp; Teacher Portal</a> · <a href="https://mathwrite.dhyanshedu.com">AI Math Solver</a> · <a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms</a></span></span></div></footer>
 <script>
   const form = document.getElementById('uaeEnquiryForm');
   form.addEventListener('submit', async (event) => {
@@ -269,6 +349,27 @@
     }catch(error){console.warn('UAE fee catalogue refresh unavailable; showing the published page prices.',error);}
   }
   loadUaeMonthlyFees();
+</script>
+<script>
+// Mobile menu toggle
+(function(){
+  var btn=document.querySelector('.nav-toggle');
+  if(!btn)return;
+  var nav=document.getElementById(btn.getAttribute('aria-controls'));
+  if(!nav)return;
+  function setOpen(open){
+    btn.setAttribute('aria-expanded',open?'true':'false');
+    btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+    nav.classList.toggle('is-open',open);
+  }
+  btn.addEventListener('click',function(){setOpen(btn.getAttribute('aria-expanded')!=='true');});
+  nav.addEventListener('click',function(e){if(e.target.closest('a'))setOpen(false);});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&btn.getAttribute('aria-expanded')==='true'){setOpen(false);btn.focus();}
+  });
+  var mq=window.matchMedia('(min-width:851px)');
+  (mq.addEventListener?mq.addEventListener.bind(mq,'change'):mq.addListener.bind(mq))(function(){if(mq.matches)setOpen(false);});
+})();
 </script>
 </body>
 </html>
