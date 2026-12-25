@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /global-preview/
+Disallow: /global-preview
+
+Sitemap: https://dhyanshedu.com/sitemap.xml
